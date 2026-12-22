@@ -1,0 +1,3648 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="tool">
+  <meta name="design-style" content="briefing">
+  <title>Bài giảng Tương tác IELTS Speaking Part 1: Topic 03 — Study</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Briefing style tokens */
+      --background: #faf9f5;
+      --surface-container-low: #ffffff;
+      --surface-container: #f1efe8;
+      --surface-container-high: #e6e2d6;
+
+      --on-surface: #17181a;
+      --on-surface-variant: #56585c;
+
+      --outline: #17181a;
+      --outline-variant: #dedad0;
+
+      --primary: #17181a;
+      --on-primary: #faf9f5;
+      --primary-container: #f2b705;
+      --on-primary-container: #17181a;
+      --secondary: #1f4e5f;
+      --tertiary: #785008;
+      --error: #b42318;
+      --on-error: #ffffff;
+
+      /* Semantic & tag surface tokens */
+      --positive: #2b6e52;
+      --warning: #785008;
+      --focus: #1f4e5f;
+      --tag-amber-bg: #f5e6c4;
+      --tag-slate-bg: #e4eef2;
+      --tag-pine-bg: #e3f0ea;
+      --tag-error-bg: #fdecec;
+      --backdrop-scrim: rgba(23, 24, 26, 0.45);
+      --toast-shadow: 0 4px 12px rgba(23, 24, 26, 0.2);
+      --border-soft: #c8c4b8;
+
+      --data-1: #1f4e5f;
+      --data-2: #d99000;
+      --data-3: #2b6e52;
+      --data-4: #b84a39;
+      --data-context: #c4bfb2;
+
+      /* Fonts */
+      --font-headline: 'Source Serif 4', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'Geist Mono', 'Plus Jakarta Sans', monospace;
+
+      /* Shape */
+      --rounded: 0.25rem;
+      --rounded-lg: 0.375rem;
+      --rounded-full: 0.25rem;
+
+      /* Style effects */
+      --section-rule: 1.5px solid var(--outline);
+      --card-border: 1px solid var(--outline-variant);
+      --badge-radius: 2px;
+      --heading-tracking: -0.02em;
+      --label-tracking: 0.06em;
+
+      /* Type scale (Focused Tool) */
+      --display-size: clamp(1.75rem, 1.4rem + 1.2vw, 2.25rem);
+      --headline-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Spacing scale (4pt base) */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    header { position: static !important; }
+    button, input, select, textarea { font-family: inherit; }
+
+    :focus-visible {
+      outline: 2.5px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    /* Layout Shell */
+    .app-shell {
+      display: grid;
+      grid-template-columns: 310px minmax(0, 1fr);
+      min-height: 100vh;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+    .app-shell * { min-width: 0; }
+
+    /* Left Sidebar (Table of Contents) */
+    .sidebar {
+      background: var(--surface-container);
+      border-right: 1px solid var(--outline-variant);
+      padding: var(--space-lg) var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    .sidebar-brand {
+      border-top: var(--section-rule);
+      border-bottom: var(--section-rule);
+      padding: var(--space-sm) 0;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .dossier-pill {
+      display: inline-block;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.6875rem;
+      letter-spacing: var(--label-tracking);
+      text-transform: uppercase;
+      padding: 0.1875rem 0.5rem;
+      border-radius: var(--badge-radius);
+    }
+    .dossier-meta {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .sidebar-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.25rem;
+      line-height: 1.15;
+      margin: var(--space-sm) 0 var(--space-xs);
+      color: var(--on-surface);
+      letter-spacing: var(--heading-tracking);
+    }
+    .sidebar-sub {
+      font-size: 0.8125rem;
+      color: var(--secondary);
+      font-weight: 600;
+      margin: 0;
+    }
+
+    /* Progress & Audio Controls in Sidebar */
+    .sidebar-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .sidebar-card-title {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .progress-bar-track {
+      width: 100%;
+      height: 6px;
+      background: var(--surface-container-high);
+      border-radius: var(--rounded);
+      overflow: hidden;
+    }
+    .progress-bar-fill {
+      height: 100%;
+      background: var(--secondary);
+      width: 0%;
+      transition: width var(--dur-short) var(--ease-out);
+    }
+    .progress-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xs);
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+    }
+    .progress-stat-val {
+      font-family: var(--font-label);
+      font-weight: 600;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .audio-settings-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-xs);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+    .field-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+    .select-control {
+      background: var(--surface-container-low);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--rounded);
+      padding: 0.375rem 1.75rem 0.375rem 0.5rem;
+      font-size: 0.8125rem;
+      color: var(--on-surface);
+      min-height: 36px;
+      cursor: pointer;
+    }
+
+    /* Navigation Tree */
+    .nav-tree {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      flex: 1;
+    }
+    .nav-group-label {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--secondary);
+      padding-bottom: var(--space-xs);
+      border-bottom: 1px solid var(--outline-variant);
+      margin-bottom: var(--space-xs);
+    }
+    .nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .nav-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-left: 3px solid transparent;
+      border-radius: var(--rounded);
+      padding: 0.5rem 0.625rem;
+      min-height: 44px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+    .nav-item:hover {
+      background: var(--surface-container-high);
+    }
+    .nav-item.active {
+      background: var(--surface-container-low);
+      border-left-color: var(--primary-container);
+      font-weight: 700;
+      color: var(--on-surface);
+      box-shadow: 0 1px 0 var(--outline-variant);
+    }
+    .nav-item-main {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+    }
+    .index-num {
+      font-family: var(--font-label);
+      font-weight: 600;
+      font-size: var(--label-size);
+      color: var(--secondary);
+      flex-shrink: 0;
+    }
+    .nav-count {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+      padding: 0.1rem 0.375rem;
+      border-radius: var(--badge-radius);
+      flex-shrink: 0;
+    }
+    .nav-item.active .nav-count {
+      background: var(--tag-amber-bg);
+      color: var(--tertiary);
+    }
+
+    .sidebar-actions {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      padding-top: var(--space-sm);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    /* Mobile Topbar */
+    .mobile-topbar {
+      display: none;
+      background: var(--surface-container);
+      border-bottom: var(--section-rule);
+      padding: var(--space-sm) var(--space-md);
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .drawer-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--backdrop-scrim);
+      z-index: 45;
+    }
+    .drawer-backdrop.open { display: block; }
+    .sidebar-close-btn {
+      display: none;
+      min-height: 44px;
+      min-width: 44px;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-container-low);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--rounded);
+      color: var(--on-surface);
+      cursor: pointer;
+    }
+
+    /* Main Content Pane */
+    .content-pane {
+      padding: var(--space-xl) var(--space-xl) var(--space-2xl);
+      max-width: 1000px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .dossier-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      border-bottom: var(--section-rule);
+      padding-bottom: var(--space-sm);
+      margin-bottom: var(--space-md);
+    }
+
+    .page-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: var(--display-size);
+      letter-spacing: var(--heading-tracking);
+      line-height: 1.08;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .standfirst {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: var(--subhead-size);
+      color: var(--secondary);
+      margin: var(--space-xs) 0 0;
+    }
+
+    /* Teacher Note Box */
+    .teacher-callout {
+      background: var(--surface-container);
+      border-top: var(--section-rule);
+      padding: var(--space-md);
+      margin: var(--space-lg) 0;
+      display: flex;
+      gap: var(--space-md);
+      align-items: flex-start;
+    }
+    .teacher-badge {
+      background: var(--primary);
+      color: var(--on-primary);
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.25rem 0.5rem;
+      border-radius: var(--badge-radius);
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+    .teacher-text {
+      margin: 0;
+      font-size: 0.9375rem;
+      max-width: 65ch;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      border-radius: var(--rounded);
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.875rem;
+      padding: 0.5rem 0.875rem;
+      min-height: 44px;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      border: 1px solid var(--primary);
+    }
+    .btn-primary:hover {
+      background: var(--secondary);
+      border-color: var(--secondary);
+    }
+    .btn-secondary {
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      border: 1px solid var(--border-soft);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-container-high);
+    }
+    .btn-sm {
+      min-height: 36px;
+      padding: 0.35rem 0.65rem;
+      font-size: 0.8125rem;
+    }
+    .btn-audio {
+      background: var(--tag-slate-bg);
+      color: var(--secondary);
+      border: 1px solid var(--outline-variant);
+      min-height: 36px;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      border-radius: var(--rounded);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-audio:hover {
+      background: var(--surface-container-high);
+    }
+    .btn-audio.playing {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--outline);
+    }
+    .btn-check {
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      border: 1px solid var(--border-soft);
+      min-height: 36px;
+      padding: 0.3rem 0.65rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      border-radius: var(--rounded);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      cursor: pointer;
+    }
+    .btn-check.done {
+      background: var(--tag-pine-bg);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+
+    /* Cards & Grids */
+    .figure-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+    }
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+      margin: var(--space-lg) 0;
+    }
+    .stat-value {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.875rem;
+      font-variant-numeric: lining-nums tabular-nums;
+      color: var(--on-surface);
+      line-height: 1.1;
+      margin: var(--space-xs) 0;
+    }
+    .stat-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      text-transform: uppercase;
+    }
+
+    /* Filter / Toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-md);
+      margin: var(--space-lg) 0;
+      background: var(--surface-container);
+      padding: var(--space-md);
+      border-radius: var(--rounded-lg);
+    }
+    .input-control {
+      background: var(--surface-container-low);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--rounded);
+      padding: 0.5rem 0.75rem;
+      font-size: 0.9375rem;
+      color: var(--on-surface);
+      min-height: 44px;
+      width: 100%;
+    }
+    .toolbar .field-group { flex: 1 1 220px; }
+
+    /* Vocabulary Cards (Common -> B2 -> C1) */
+    .vocab-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .vocab-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .vocab-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .vocab-tiers {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .vocab-tier {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-sm) var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .vocab-tier.tier-c1 {
+      border-top: 3px solid var(--secondary);
+    }
+    .vocab-tier.tier-b2 {
+      border-top: 3px solid var(--data-2);
+    }
+    .vocab-tier.tier-common {
+      border-top: 3px solid var(--data-context);
+    }
+    .tier-badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-xs);
+    }
+    .tier-tag {
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 0.15rem 0.4rem;
+      border-radius: var(--badge-radius);
+      text-transform: uppercase;
+    }
+    .tier-tag-common { background: var(--surface-container); color: var(--on-surface-variant); }
+    .tier-tag-b2 { background: var(--tag-amber-bg); color: var(--tertiary); }
+    .tier-tag-c1 { background: var(--tag-slate-bg); color: var(--secondary); }
+
+    .word-en {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.125rem;
+      color: var(--on-surface);
+      line-height: 1.25;
+    }
+    .word-vi {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+    }
+    .example-box {
+      border-top: 1px dashed var(--outline-variant);
+      padding-top: var(--space-xs);
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .example-en {
+      font-size: 0.875rem;
+      color: var(--on-surface);
+      font-style: italic;
+    }
+
+    /* Collocation & Idiom Grid */
+    .phrase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .phrase-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .phrase-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .phrase-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: auto;
+      padding-top: var(--space-xs);
+      border-top: 1px solid var(--outline-variant);
+    }
+
+    /* Sentence Patterns */
+    .pattern-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      margin-bottom: var(--space-md);
+    }
+    .pattern-head {
+      display: flex;
+      align-items: baseline;
+      gap: var(--space-sm);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-xs);
+      margin-bottom: var(--space-md);
+    }
+    .pattern-title {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.15rem;
+      margin: 0;
+    }
+    .pattern-compare {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+    .pattern-col {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .pattern-formula {
+      font-weight: 600;
+      color: var(--on-surface);
+    }
+
+    /* Tables */
+    .dossier-table-wrap {
+      overflow-x: auto;
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      margin: var(--space-md) 0;
+    }
+    .dossier-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.9rem;
+    }
+    .dossier-table th {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--on-surface);
+      background: var(--surface-container);
+      border-bottom: var(--section-rule);
+      padding: var(--space-sm) var(--space-md);
+    }
+    .dossier-table td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      vertical-align: top;
+    }
+    .dossier-table tr:last-child td { border-bottom: none; }
+
+    /* Question Cards (Section III) */
+    .topic-vocab-strip {
+      background: var(--surface-container);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+      margin: var(--space-md) 0 var(--space-lg);
+    }
+    .cue-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      margin-top: var(--space-xs);
+    }
+    .cue-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--tag-amber-bg);
+      color: var(--tertiary);
+      border: 1px solid transparent;
+      border-radius: var(--rounded);
+      padding: 0.25rem 0.5rem;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 32px;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .cue-chip:hover {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .cue-chip.used {
+      background: var(--tag-pine-bg);
+      color: var(--positive);
+      border-color: var(--positive);
+    }
+
+    .question-card {
+      background: var(--surface-container-low);
+      border: var(--card-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      margin-bottom: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+    }
+    .question-card.completed {
+      border-left: 4px solid var(--positive);
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-md);
+      border-bottom: 1px solid var(--outline-variant);
+      padding-bottom: var(--space-sm);
+    }
+    .q-en {
+      font-family: var(--font-headline);
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: var(--on-surface);
+      margin: 0.2rem 0;
+      line-height: 1.25;
+    }
+    .q-vi {
+      font-size: 0.9375rem;
+      color: var(--secondary);
+      font-weight: 500;
+      margin: 0;
+    }
+    .q-path {
+      font-family: var(--font-label);
+      font-size: 0.75rem;
+      color: var(--on-surface-variant);
+      margin-top: var(--space-xs);
+    }
+
+    .c1-transcript-box {
+      background: var(--background);
+      border: 1px solid var(--outline-variant);
+      border-left: 3px solid var(--secondary);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .c1-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .transcript-text {
+      font-size: 0.975rem;
+      line-height: 1.65;
+      color: var(--on-surface);
+      margin: 0;
+    }
+    .transcript-note {
+      font-size: 0.85rem;
+      color: var(--on-surface-variant);
+      border-top: 1px dashed var(--outline-variant);
+      padding-top: var(--space-xs);
+      margin: 0;
+    }
+    .transcript-hidden-note {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      font-style: italic;
+    }
+
+    .practice-write-box {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .textarea-control {
+      width: 100%;
+      min-height: 104px;
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--rounded);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.9375rem;
+      line-height: 1.55;
+      resize: vertical;
+    }
+    .write-feedback {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Section Pagination */
+    .section-pager {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      border-top: var(--section-rule);
+      padding-top: var(--space-lg);
+      margin-top: var(--space-xl);
+    }
+
+    /* Inline Toast */
+    .toast-banner {
+      position: fixed;
+      bottom: var(--space-lg);
+      right: var(--space-lg);
+      background: var(--primary);
+      color: var(--on-primary);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      font-size: 0.875rem;
+      font-weight: 500;
+      z-index: 60;
+      display: none;
+      max-width: 340px;
+      box-shadow: var(--toast-shadow);
+    }
+    .toast-banner.show { display: block; }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .vocab-tiers {
+        grid-template-columns: 1fr;
+      }
+      .pattern-compare {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .app-shell {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .mobile-topbar {
+        display: flex;
+      }
+      .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(320px, 88vw);
+        z-index: 50;
+        transform: translateX(-105%);
+        transition: transform var(--dur-short) var(--ease-out);
+      }
+      .sidebar.open {
+        transform: translateX(0);
+      }
+      .sidebar-close-btn {
+        display: inline-flex;
+      }
+      .content-pane {
+        padding: var(--space-lg) var(--space-md) var(--space-2xl);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .content-pane {
+        padding: var(--space-md) var(--space-sm) var(--space-2xl);
+      }
+      .question-card {
+        padding: var(--space-md);
+      }
+      .q-header {
+        flex-direction: column;
+      }
+      .section-pager {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Mobile / Tablet Sticky Header -->
+  <div class="mobile-topbar">
+    <button type="button" class="btn btn-secondary btn-sm" onclick="toggleSidebar(true)" aria-label="Mở danh mục bài giảng">
+      <i data-lucide="menu" aria-hidden="true" style="width:18px;height:18px;"></i>
+      <span>Danh mục bài giảng</span>
+    </button>
+    <span id="mobile-active-label" class="dossier-meta">TỔNG QUAN</span>
+  </div>
+  <div id="drawer-backdrop" class="drawer-backdrop" onclick="toggleSidebar(false)"></div>
+
+  <div class="app-shell">
+    <!-- LEFT SIDEBAR: LECTURE TABLE OF CONTENTS -->
+    <aside id="sidebar" class="sidebar" aria-label="Danh mục bài giảng">
+      <div class="sidebar-brand">
+        <div class="brand-row">
+          <span class="dossier-pill">IELTS PART 1</span>
+          <span class="dossier-meta">TOPIC 03 · STUDY</span>
+          <button type="button" class="sidebar-close-btn" onclick="toggleSidebar(false)" aria-label="Đóng danh mục">
+            <i data-lucide="x" aria-hidden="true" style="width:18px;height:18px;"></i>
+          </button>
+        </div>
+        <h2 class="sidebar-title">Study — Học tập</h2>
+        <p class="sidebar-sub">Bài giảng tương tác từ B1 lên B2–C1</p>
+      </div>
+
+      <!-- Progress Tracker -->
+      <div class="sidebar-card">
+        <div class="sidebar-card-title">
+          <span>Tiến độ luyện tập</span>
+          <span id="sidebar-progress-pct">0%</span>
+        </div>
+        <div class="progress-bar-track" aria-hidden="true">
+          <div id="sidebar-progress-fill" class="progress-bar-fill"></div>
+        </div>
+        <div class="progress-stats">
+          <div>Từ đã thuộc: <span id="stat-vocab-done" class="progress-stat-val">0/105</span></div>
+          <div>Câu đã viết: <span id="stat-q-done" class="progress-stat-val">0/60</span></div>
+        </div>
+      </div>
+
+      <!-- Audio Controls -->
+      <div class="sidebar-card">
+        <div class="sidebar-card-title">
+          <span>Cài đặt giọng đọc</span>
+          <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+        </div>
+        <div class="audio-settings-grid">
+          <div class="field-group">
+            <label for="voice-accent" class="field-label">Giọng</label>
+            <select id="voice-accent" class="select-control" onchange="updateAudioSetting('accent', this.value)">
+              <option value="en-GB">Anh – Anh</option>
+              <option value="en-US">Anh – Mỹ</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="speech-rate" class="field-label">Tốc độ</label>
+            <select id="speech-rate" class="select-control" onchange="updateAudioSetting('rate', this.value)">
+              <option value="0.85">0.85× Chậm</option>
+              <option value="1.0" selected>1.0× Chuẩn</option>
+              <option value="1.15">1.15× Nhanh</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation Menu -->
+      <nav id="nav-tree" class="nav-tree" aria-label="Cấu trúc bài học"></nav>
+
+      <!-- Export & Reset -->
+      <div class="sidebar-actions">
+        <button type="button" class="btn btn-secondary btn-sm" onclick="exportStudentNotes()">
+          <i data-lucide="download" aria-hidden="true" style="width:15px;height:15px;"></i>
+          <span>Xuất bài làm của bạn (.txt)</span>
+        </button>
+        <button type="button" id="reset-progress-btn" class="btn btn-secondary btn-sm" onclick="handleResetProgress(this)">
+          <i data-lucide="rotate-ccw" aria-hidden="true" style="width:15px;height:15px;"></i>
+          <span>Đặt lại tiến độ</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- RIGHT WORKSPACE: CONTENT PANE -->
+    <main id="content-pane" class="content-pane" tabindex="-1"></main>
+  </div>
+
+  <div id="toast-banner" class="toast-banner" role="status" aria-live="polite"></div>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // 1. DATA: VOCABULARY BANK (60 WORDS x 3 LEVELS + EXAMPLES)
+    // =========================================================================
+    const VOCAB_GROUPS = [
+      {
+        id: `vocab-1`,
+        code: `I.1`,
+        titleVi: `Quá trình học và tiếp thu`,
+        titleEn: `Learning processes`,
+        rangeLabel: `Từ 01–15`,
+        items: [
+          {
+            num: 1,
+            common: { word: `study`, meaning: `học`, example: `I study English for an hour every evening.` },
+            b2: { word: `pursue a course`, meaning: `theo học một khóa`, example: `I am currently pursuing a course in graphic design.` },
+            c1: { word: `undertake formal study`, meaning: `theo đuổi việc học chính quy`, example: `I plan to undertake formal study in economics next year.` }
+          },
+          {
+            num: 2,
+            common: { word: `learn`, meaning: `học, tiếp thu`, example: `I learn new words by reading short articles.` },
+            b2: { word: `acquire knowledge`, meaning: `tiếp thu kiến thức`, example: `Students acquire knowledge more quickly through discussion.` },
+            c1: { word: `internalise knowledge`, meaning: `tiếp thu và biến thành kiến thức của mình`, example: `Teaching others helps me internalise knowledge deeply.` }
+          },
+          {
+            num: 3,
+            common: { word: `read`, meaning: `đọc`, example: `I read my notes before going to bed.` },
+            b2: { word: `read extensively`, meaning: `đọc rộng`, example: `Reading extensively improves both vocabulary and writing style.` },
+            c1: { word: `engage critically with texts`, meaning: `đọc và phân tích văn bản một cách phản biện`, example: `University essays require us to engage critically with texts.` }
+          },
+          {
+            num: 4,
+            common: { word: `write`, meaning: `viết`, example: `I write a short summary after every lesson.` },
+            b2: { word: `produce written work`, meaning: `tạo bài viết`, example: `We have to produce written work every Friday.` },
+            c1: { word: `articulate ideas in writing`, meaning: `diễn đạt ý tưởng rõ ràng qua văn bản`, example: `Outlining first helps me articulate ideas in writing clearly.` }
+          },
+          {
+            num: 5,
+            common: { word: `listen`, meaning: `nghe`, example: `I listen carefully when my teacher speaks.` },
+            b2: { word: `listen attentively`, meaning: `lắng nghe chăm chú`, example: `Listening attentively in class saves me hours of revision.` },
+            c1: { word: `process spoken information`, meaning: `xử lý thông tin nghe được`, example: `Note-taking helps me process spoken information during lectures.` }
+          },
+          {
+            num: 6,
+            common: { word: `speak`, meaning: `nói`, example: `I speak English with my classmates twice a week.` },
+            b2: { word: `express ideas clearly`, meaning: `diễn đạt ý rõ ràng`, example: `Short examples help me express ideas clearly in debates.` },
+            c1: { word: `articulate a viewpoint`, meaning: `trình bày quan điểm mạch lạc`, example: `Seminars taught me how to articulate a viewpoint under pressure.` }
+          },
+          {
+            num: 7,
+            common: { word: `understand`, meaning: `hiểu`, example: `I understand grammar rules better with examples.` },
+            b2: { word: `grasp a concept`, meaning: `nắm bắt khái niệm`, example: `It took me a few days to grasp a concept in physics.` },
+            c1: { word: `develop a nuanced understanding`, meaning: `hiểu sâu, có phân biệt sắc thái`, example: `Case studies helped me develop a nuanced understanding of law.` }
+          },
+          {
+            num: 8,
+            common: { word: `remember`, meaning: `nhớ`, example: `I remember formulas when I practise them often.` },
+            b2: { word: `retain information`, meaning: `lưu giữ thông tin`, example: `Spaced repetition helps me retain information for months.` },
+            c1: { word: `retrieve knowledge from memory`, meaning: `truy xuất kiến thức từ trí nhớ`, example: `Self-testing trains my brain to retrieve knowledge from memory.` }
+          },
+          {
+            num: 9,
+            common: { word: `forget`, meaning: `quên`, example: `I sometimes forget dates in history class.` },
+            b2: { word: `lose track of details`, meaning: `quên mất các chi tiết`, example: `Without notes, I quickly lose track of details.` },
+            c1: { word: `struggle to retrieve information`, meaning: `gặp khó khi nhớ lại thông tin`, example: `Under exam stress, I sometimes struggle to retrieve information.` }
+          },
+          {
+            num: 10,
+            common: { word: `practise`, meaning: `luyện tập`, example: `I practise speaking in front of a mirror.` },
+            b2: { word: `reinforce skills`, meaning: `củng cố kỹ năng`, example: `Daily quizzes help students reinforce skills effectively.` },
+            c1: { word: `consolidate learning`, meaning: `củng cố và hệ thống hóa điều đã học`, example: `Weekend reviews allow me to consolidate learning across subjects.` }
+          },
+          {
+            num: 11,
+            common: { word: `review`, meaning: `ôn lại`, example: `I review my flashcards on the bus.` },
+            b2: { word: `revise material`, meaning: `ôn tập nội dung`, example: `I revise material from each unit every Sunday.` },
+            c1: { word: `revisit previously covered material`, meaning: `xem lại kiến thức đã học`, example: `I revisit previously covered material at regular intervals.` }
+          },
+          {
+            num: 12,
+            common: { word: `repeat`, meaning: `lặp lại`, example: `I repeat new phrases aloud three times.` },
+            b2: { word: `rehearse content`, meaning: `luyện nhắc lại nội dung`, example: `I rehearse content before giving a class presentation.` },
+            c1: { word: `engage in deliberate practice`, meaning: `luyện tập có chủ đích`, example: `To improve fluency, I engage in deliberate practice every morning.` }
+          },
+          {
+            num: 13,
+            common: { word: `ask`, meaning: `hỏi`, example: `I ask my teacher whenever I feel confused.` },
+            b2: { word: `seek clarification`, meaning: `hỏi để làm rõ`, example: `I always seek clarification when assignment instructions are vague.` },
+            c1: { word: `formulate probing questions`, meaning: `đặt câu hỏi đào sâu`, example: `Good students formulate probing questions rather than accepting claims.` }
+          },
+          {
+            num: 14,
+            common: { word: `answer`, meaning: `trả lời`, example: `I try to answer at least two questions per lesson.` },
+            b2: { word: `respond to a question`, meaning: `phản hồi câu hỏi`, example: `Take a second to think before you respond to a question.` },
+            c1: { word: `provide a reasoned response`, meaning: `đưa ra câu trả lời có lập luận`, example: `Examiners appreciate candidates who provide a reasoned response.` }
+          },
+          {
+            num: 15,
+            common: { word: `explain`, meaning: `giải thích`, example: `My tutor explains hard problems clearly.` },
+            b2: { word: `illustrate an idea`, meaning: `minh họa ý tưởng`, example: `I often use real stories to illustrate an idea.` },
+            c1: { word: `elucidate a complex concept`, meaning: `làm sáng tỏ khái niệm phức tạp`, example: `Simple diagrams can elucidate a complex concept in seconds.` }
+          }
+        ]
+      },
+      {
+        id: `vocab-2`,
+        code: `I.2`,
+        titleVi: `Môi trường và kết quả học tập`,
+        titleEn: `Academic environment`,
+        rangeLabel: `Từ 16–30`,
+        items: [
+          {
+            num: 16,
+            common: { word: `school`, meaning: `trường học`, example: `My school has a quiet library on the third floor.` },
+            b2: { word: `educational institution`, meaning: `cơ sở giáo dục`, example: `I chose this educational institution for its strong science faculty.` },
+            c1: { word: `academic institution`, meaning: `cơ sở học thuật`, example: `The university is a respected academic institution in my city.` }
+          },
+          {
+            num: 17,
+            common: { word: `class`, meaning: `lớp học/buổi học`, example: `My morning class starts at eight o'clock.` },
+            b2: { word: `lesson`, meaning: `tiết học`, example: `Today's history lesson focused on post-war reconstruction.` },
+            c1: { word: `instructional session`, meaning: `buổi giảng dạy`, example: `Each instructional session combines theory with group problem-solving.` }
+          },
+          {
+            num: 18,
+            common: { word: `subject`, meaning: `môn học`, example: `Biology is my favourite subject at school.` },
+            b2: { word: `field of study`, meaning: `lĩnh vực học`, example: `Environmental science is a rapidly growing field of study.` },
+            c1: { word: `academic discipline`, meaning: `ngành học thuật`, example: `Psychology is an academic discipline that bridges science and society.` }
+          },
+          {
+            num: 19,
+            common: { word: `teacher`, meaning: `giáo viên`, example: `My English teacher encourages us to speak freely.` },
+            b2: { word: `instructor`, meaning: `người giảng dạy`, example: `Our coding instructor gives very practical feedback.` },
+            c1: { word: `educator`, meaning: `nhà giáo dục`, example: `A dedicated educator inspires curiosity beyond the syllabus.` }
+          },
+          {
+            num: 20,
+            common: { word: `student`, meaning: `học sinh/sinh viên`, example: `I am a final-year university student.` },
+            b2: { word: `learner`, meaning: `người học`, example: `Every learner absorbs information at a slightly different pace.` },
+            c1: { word: `independent learner`, meaning: `người học tự chủ`, example: `Online courses require you to become an independent learner.` }
+          },
+          {
+            num: 21,
+            common: { word: `classmate`, meaning: `bạn cùng lớp`, example: `I often share lecture notes with a classmate.` },
+            b2: { word: `peer`, meaning: `bạn đồng trang lứa`, example: `Discussing essays with a peer reveals blind spots.` },
+            c1: { word: `academic peer`, meaning: `bạn đồng môn`, example: `Constructive critique from an academic peer sharpens my arguments.` }
+          },
+          {
+            num: 22,
+            common: { word: `homework`, meaning: `bài tập về nhà`, example: `I finish my homework right after dinner.` },
+            b2: { word: `assignment`, meaning: `nhiệm vụ/bài tập`, example: `We have a two-thousand-word assignment due next Monday.` },
+            c1: { word: `independent coursework`, meaning: `bài tập môn học làm độc lập`, example: `Independent coursework accounts for half of our final grade.` }
+          },
+          {
+            num: 23,
+            common: { word: `book`, meaning: `sách`, example: `I borrow science books from the local library.` },
+            b2: { word: `learning resource`, meaning: `tài nguyên học tập`, example: `Podcasts have become a valuable learning resource for me.` },
+            c1: { word: `reference material`, meaning: `tài liệu tham khảo`, example: `I keep trustworthy reference material bookmarked for research.` }
+          },
+          {
+            num: 24,
+            common: { word: `notes`, meaning: `ghi chép`, example: `My notes are colour-coded by topic.` },
+            b2: { word: `study notes`, meaning: `ghi chép học tập`, example: `Organising study notes weekly prevents exam panic.` },
+            c1: { word: `annotated notes`, meaning: `ghi chép có chú giải`, example: `Annotated notes help me trace how my ideas evolved.` }
+          },
+          {
+            num: 25,
+            common: { word: `study plan`, meaning: `kế hoạch học tập`, example: `I write a simple study plan every Sunday.` },
+            b2: { word: `learning plan`, meaning: `kế hoạch học tập`, example: `A realistic learning plan keeps me consistent during busy weeks.` },
+            c1: { word: `structured learning programme`, meaning: `chương trình học có hệ thống`, example: `I thrive when following a structured learning programme.` }
+          },
+          {
+            num: 26,
+            common: { word: `test`, meaning: `bài kiểm tra`, example: `We have a short vocabulary test every Wednesday.` },
+            b2: { word: `assessment`, meaning: `hoạt động đánh giá`, example: `Continuous assessment feels fairer than a single final score.` },
+            c1: { word: `formative assessment`, meaning: `đánh giá vì sự tiến bộ`, example: `Formative assessment shows exactly which skills need extra work.` }
+          },
+          {
+            num: 27,
+            common: { word: `exam`, meaning: `kỳ thi`, example: `I feel slightly nervous before a big exam.` },
+            b2: { word: `formal examination`, meaning: `kỳ thi chính thức`, example: `Students prepare for months ahead of a formal examination.` },
+            c1: { word: `high-stakes examination`, meaning: `kỳ thi có hệ quả quan trọng`, example: `University entrance is a high-stakes examination in my country.` }
+          },
+          {
+            num: 28,
+            common: { word: `mark`, meaning: `điểm số`, example: `I got a good mark on my chemistry lab report.` },
+            b2: { word: `grade`, meaning: `điểm/xếp loại`, example: `Consistent effort helped me raise my grade this semester.` },
+            c1: { word: `academic attainment`, meaning: `mức độ đạt chuẩn học tập`, example: `Exams measure academic attainment, though not always creativity.` }
+          },
+          {
+            num: 29,
+            common: { word: `result`, meaning: `kết quả`, example: `I was relieved when I saw my final result.` },
+            b2: { word: `academic achievement`, meaning: `thành tích học tập`, example: `Winning the scholarship was my proudest academic achievement.` },
+            c1: { word: `learning outcome`, meaning: `kết quả đầu ra của việc học`, example: `Practical projects often produce a deeper learning outcome.` }
+          },
+          {
+            num: 30,
+            common: { word: `mistake`, meaning: `lỗi`, example: `I learn a lot from every mistake I make.` },
+            b2: { word: `error`, meaning: `lỗi sai`, example: `Proofreading twice helps me catch careless errors.` },
+            c1: { word: `misconception`, meaning: `nhận thức sai/hiểu sai`, example: `Class debates quickly cleared up a common misconception about economics.` }
+          }
+        ]
+      },
+      {
+        id: `vocab-3`,
+        code: `I.3`,
+        titleVi: `Động lực và thói quen học tập`,
+        titleEn: `Motivation & study habits`,
+        rangeLabel: `Từ 31–45`,
+        items: [
+          {
+            num: 31,
+            common: { word: `goal`, meaning: `mục tiêu`, example: `My main goal is to reach band seven in IELTS.` },
+            b2: { word: `learning objective`, meaning: `mục tiêu học tập`, example: `Setting a clear learning objective makes each session purposeful.` },
+            c1: { word: `long-term academic aspiration`, meaning: `khát vọng học tập lâu dài`, example: `Doing a master's degree abroad is my long-term academic aspiration.` }
+          },
+          {
+            num: 32,
+            common: { word: `plan`, meaning: `kế hoạch`, example: `I make a weekly plan for all my assignments.` },
+            b2: { word: `study schedule`, meaning: `lịch học`, example: `Sticking to a study schedule stops me from procrastinating.` },
+            c1: { word: `strategic study plan`, meaning: `kế hoạch học có chiến lược`, example: `Before finals, I draft a strategic study plan prioritising weak topics.` }
+          },
+          {
+            num: 33,
+            common: { word: `habit`, meaning: `thói quen`, example: `Reading every morning is a good habit.` },
+            b2: { word: `study routine`, meaning: `nếp học tập`, example: `A consistent study routine lowers stress before deadlines.` },
+            c1: { word: `consistent learning practice`, meaning: `thực hành học tập nhất quán`, example: `Fluency comes from consistent learning practice rather than cramming.` }
+          },
+          {
+            num: 34,
+            common: { word: `focus`, meaning: `tập trung`, example: `I need silence to focus on reading.` },
+            b2: { word: `maintain concentration`, meaning: `duy trì sự tập trung`, example: `Short breaks help me maintain concentration for two hours.` },
+            c1: { word: `sustain attention`, meaning: `duy trì chú ý trong thời gian dài`, example: `Turning off my phone lets me sustain attention on dense texts.` }
+          },
+          {
+            num: 35,
+            common: { word: `effort`, meaning: `nỗ lực`, example: `Good writing takes time and effort.` },
+            b2: { word: `make a sustained effort`, meaning: `nỗ lực liên tục`, example: `You need to make a sustained effort to master a language.` },
+            c1: { word: `demonstrate perseverance`, meaning: `thể hiện sự kiên trì`, example: `Students who demonstrate perseverance usually overcome early setbacks.` }
+          },
+          {
+            num: 36,
+            common: { word: `try`, meaning: `cố gắng`, example: `I try to learn five new collocations daily.` },
+            b2: { word: `make an attempt`, meaning: `thử thực hiện`, example: `I always make an attempt to solve a problem before checking answers.` },
+            c1: { word: `take the initiative`, meaning: `chủ động thực hiện`, example: `In group work, I try to take the initiative and outline our steps.` }
+          },
+          {
+            num: 37,
+            common: { word: `improve`, meaning: `cải thiện`, example: `My pronunciation has improved since last summer.` },
+            b2: { word: `make steady progress`, meaning: `tiến bộ đều đặn`, example: `With daily practice, I am making steady progress in speaking.` },
+            c1: { word: `refine one's skills`, meaning: `trau dồi kỹ năng`, example: `Peer feedback helps me refine my skills in academic writing.` }
+          },
+          {
+            num: 38,
+            common: { word: `good at`, meaning: `giỏi về`, example: `I am fairly good at solving logic puzzles.` },
+            b2: { word: `be proficient in`, meaning: `thành thạo`, example: `By graduation, I hope to be proficient in data analysis.` },
+            c1: { word: `demonstrate expertise in`, meaning: `thể hiện chuyên môn sâu`, example: `Our lecturer demonstrates expertise in renewable energy systems.` }
+          },
+          {
+            num: 39,
+            common: { word: `hard`, meaning: `khó`, example: `Organic chemistry was quite hard for me.` },
+            b2: { word: `challenging`, meaning: `có tính thử thách`, example: `Public speaking is challenging, yet very rewarding.` },
+            c1: { word: `intellectually demanding`, meaning: `đòi hỏi tư duy cao`, example: `Philosophy essays are intellectually demanding but sharpen reasoning.` }
+          },
+          {
+            num: 40,
+            common: { word: `easy`, meaning: `dễ`, example: `The first chapter was easy to understand.` },
+            b2: { word: `straightforward`, meaning: `dễ hiểu, dễ thực hiện`, example: `Once you know the formula, the calculation is straightforward.` },
+            c1: { word: `readily accessible`, meaning: `dễ tiếp cận`, example: `Visual metaphors make abstract theories readily accessible to beginners.` }
+          },
+          {
+            num: 41,
+            common: { word: `interesting`, meaning: `thú vị`, example: `I find world history really interesting.` },
+            b2: { word: `engaging`, meaning: `cuốn hút`, example: `Our professor uses real debates to make lectures engaging.` },
+            c1: { word: `intellectually stimulating`, meaning: `kích thích tư duy`, example: `I enjoy subjects that are intellectually stimulating and relevant.` }
+          },
+          {
+            num: 42,
+            common: { word: `boring`, meaning: `nhàm chán`, example: `Copying slides without discussion feels boring.` },
+            b2: { word: `monotonous`, meaning: `đơn điệu`, example: `Memorising long word lists becomes monotonous after ten minutes.` },
+            c1: { word: `uninspiring`, meaning: `thiếu sức truyền cảm hứng`, example: `Purely theoretical classes can feel uninspiring without practical links.` }
+          },
+          {
+            num: 43,
+            common: { word: `worried`, meaning: `lo lắng`, example: `I felt worried before my first oral test.` },
+            b2: { word: `anxious`, meaning: `bồn chồn, lo âu`, example: `Many learners feel anxious when speaking in front of strangers.` },
+            c1: { word: `apprehensive`, meaning: `e ngại, bất an`, example: `I was apprehensive about studying online at first, though I adapted quickly.` }
+          },
+          {
+            num: 44,
+            common: { word: `tired`, meaning: `mệt`, example: `I feel tired if I study past midnight.` },
+            b2: { word: `mentally exhausted`, meaning: `kiệt sức về tinh thần`, example: `After three back-to-back exams, I felt mentally exhausted.` },
+            c1: { word: `cognitively fatigued`, meaning: `mệt mỏi do hoạt động nhận thức`, example: `When I become cognitively fatigued, I take a brisk walk outside.` }
+          },
+          {
+            num: 45,
+            common: { word: `busy`, meaning: `bận rộn`, example: `Exam season is always a busy time for students.` },
+            b2: { word: `have a heavy workload`, meaning: `có khối lượng việc lớn`, example: `Final-year students often have a heavy workload.` },
+            c1: { word: `be stretched thin`, meaning: `bị quá tải vì nhiều nhiệm vụ`, example: `With part-time work and classes, I sometimes feel stretched thin.` }
+          }
+        ]
+      },
+      {
+        id: `vocab-4`,
+        code: `I.4`,
+        titleVi: `Tương tác, tư duy và kỹ năng`,
+        titleEn: `Interaction, thinking & future skills`,
+        rangeLabel: `Từ 46–60`,
+        items: [
+          {
+            num: 46,
+            common: { word: `help`, meaning: `giúp đỡ`, example: `My older sister helps me with difficult essays.` },
+            b2: { word: `provide guidance`, meaning: `đưa ra hướng dẫn`, example: `Tutors provide guidance on structuring research papers.` },
+            c1: { word: `offer constructive support`, meaning: `hỗ trợ mang tính xây dựng`, example: `Good mentors offer constructive support without doing the work for you.` }
+          },
+          {
+            num: 47,
+            common: { word: `work together`, meaning: `làm cùng nhau`, example: `We work together on science experiments.` },
+            b2: { word: `collaborate`, meaning: `cộng tác`, example: `Students collaborate online using shared documents.` },
+            c1: { word: `engage in collaborative learning`, meaning: `tham gia học tập hợp tác`, example: `I like to engage in collaborative learning when tackling case studies.` }
+          },
+          {
+            num: 48,
+            common: { word: `share`, meaning: `chia sẻ`, example: `We share helpful websites in our class chat.` },
+            b2: { word: `exchange ideas`, meaning: `trao đổi ý tưởng`, example: `Seminars give us a chance to exchange ideas openly.` },
+            c1: { word: `engage in intellectual exchange`, meaning: `trao đổi học thuật`, example: `University life lets you engage in intellectual exchange with diverse peers.` }
+          },
+          {
+            num: 49,
+            common: { word: `talk about`, meaning: `nói về`, example: `We talk about current news in English class.` },
+            b2: { word: `discuss a topic`, meaning: `thảo luận chủ đề`, example: `Working in pairs makes it easier to discuss a topic deeply.` },
+            c1: { word: `explore contrasting perspectives`, meaning: `khám phá góc nhìn đối lập`, example: `Debate clubs train us to explore contrasting perspectives respectfully.` }
+          },
+          {
+            num: 50,
+            common: { word: `think`, meaning: `suy nghĩ`, example: `I think carefully before choosing my major.` },
+            b2: { word: `reflect on ideas`, meaning: `suy ngẫm về ý tưởng`, example: `Keeping a journal helps me reflect on ideas after class.` },
+            c1: { word: `evaluate evidence critically`, meaning: `đánh giá bằng chứng phản biện`, example: `Academic reading teaches us to evaluate evidence critically.` }
+          },
+          {
+            num: 51,
+            common: { word: `solve`, meaning: `giải quyết`, example: `I enjoy trying to solve tricky maths problems.` },
+            b2: { word: `tackle a problem`, meaning: `xử lý vấn đề`, example: `Breaking tasks down is the best way to tackle a problem.` },
+            c1: { word: `devise a viable solution`, meaning: `đề xuất giải pháp khả thi`, example: `Our team worked overnight to devise a viable solution for the project.` }
+          },
+          {
+            num: 52,
+            common: { word: `choose`, meaning: `chọn`, example: `I chose biology because I love nature.` },
+            b2: { word: `opt for a subject`, meaning: `lựa chọn môn học`, example: `Many students opt for a subject that leads to stable careers.` },
+            c1: { word: `make an informed choice`, meaning: `chọn dựa trên thông tin đầy đủ`, example: `Speaking with graduates helped me make an informed choice about my degree.` }
+          },
+          {
+            num: 53,
+            common: { word: `find out`, meaning: `tìm hiểu`, example: `I search online to find out how things work.` },
+            b2: { word: `carry out research`, meaning: `tiến hành nghiên cứu`, example: `We have to carry out research before writing our term paper.` },
+            c1: { word: `investigate a question systematically`, meaning: `tìm hiểu câu hỏi có hệ thống`, example: `Science trains you to investigate a question systematically.` }
+          },
+          {
+            num: 54,
+            common: { word: `check`, meaning: `kiểm tra`, example: `I always check my spelling before submitting.` },
+            b2: { word: `verify information`, meaning: `xác minh thông tin`, example: `I always verify information from AI tools against textbooks.` },
+            c1: { word: `scrutinise sources`, meaning: `xem xét nguồn một cách kỹ lưỡng`, example: `Good researchers scrutinise sources before citing them.` }
+          },
+          {
+            num: 55,
+            common: { word: `use`, meaning: `sử dụng`, example: `I use English whenever I travel.` },
+            b2: { word: `apply knowledge`, meaning: `vận dụng kiến thức`, example: `Internships let students apply knowledge to real workplaces.` },
+            c1: { word: `transfer learning to new contexts`, meaning: `chuyển giao kiến thức sang bối cảnh mới`, example: `True mastery means you can transfer learning to new contexts.` }
+          },
+          {
+            num: 56,
+            common: { word: `change`, meaning: `thay đổi`, example: `I changed my study time from night to morning.` },
+            b2: { word: `adapt a study method`, meaning: `điều chỉnh phương pháp học`, example: `I had to adapt a study method when university exams got harder.` },
+            c1: { word: `reassess one's learning strategy`, meaning: `đánh giá lại chiến lược học`, example: `After a poor mock score, I decided to reassess my learning strategy.` }
+          },
+          {
+            num: 57,
+            common: { word: `computer`, meaning: `máy tính`, example: `I use my computer to write essays.` },
+            b2: { word: `digital device`, meaning: `thiết bị số`, example: `A tablet is a handy digital device for reading PDFs.` },
+            c1: { word: `educational technology`, meaning: `công nghệ giáo dục`, example: `Educational technology has made self-study far more interactive.` }
+          },
+          {
+            num: 58,
+            common: { word: `online lesson`, meaning: `bài học trực tuyến`, example: `I take an online lesson every Saturday morning.` },
+            b2: { word: `virtual class`, meaning: `lớp học trực tuyến`, example: `A virtual class saves commuting time during rainy weather.` },
+            c1: { word: `asynchronous learning module`, meaning: `mô-đun học không đồng bộ`, example: `An asynchronous learning module lets me pause and replay hard parts.` }
+          },
+          {
+            num: 59,
+            common: { word: `future job`, meaning: `nghề tương lai`, example: `English will help me in my future job.` },
+            b2: { word: `career path`, meaning: `lộ trình nghề nghiệp`, example: `Data analytics offers an exciting career path for maths graduates.` },
+            c1: { word: `professional trajectory`, meaning: `quỹ đạo phát triển nghề nghiệp`, example: `Lifelong learning strongly shapes a person's professional trajectory.` }
+          },
+          {
+            num: 60,
+            common: { word: `skill`, meaning: `kỹ năng`, example: `Time management is an essential skill.` },
+            b2: { word: `transferable skill`, meaning: `kỹ năng chuyển đổi`, example: `Clear communication is a valuable transferable skill across industries.` },
+            c1: { word: `metacognitive skill`, meaning: `kỹ năng tự nhận thức và điều chỉnh việc học`, example: `Knowing how you learn best is a crucial metacognitive skill.` }
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 2. DATA: COLLOCATIONS (30) & IDIOMS (15) — EXACT FROM SOURCE
+    // =========================================================================
+    const COLLOCATIONS = [
+      { id: 1, phrase: `attend classes regularly`, meaning: `Đi học đều đặn`, example: `I try to attend classes regularly.` },
+      { id: 2, phrase: `pay attention in class`, meaning: `Chú ý trong giờ học`, example: `I pay attention in class and take notes.` },
+      { id: 3, phrase: `take detailed notes`, meaning: `Ghi chép chi tiết`, example: `I take detailed notes during science lessons.` },
+      { id: 4, phrase: `keep up with lessons`, meaning: `Theo kịp bài học`, example: `Reviewing at home helps me keep up with lessons.` },
+      { id: 5, phrase: `complete an assignment`, meaning: `Hoàn thành bài tập`, example: `I usually complete assignments before dinner.` },
+      { id: 6, phrase: `meet a deadline`, meaning: `Đáp ứng hạn nộp`, example: `I plan ahead so I can meet deadlines.` },
+      { id: 7, phrase: `revise for an exam`, meaning: `Ôn thi`, example: `I revise for exams with a friend.` },
+      { id: 8, phrase: `sit an exam`, meaning: `Tham dự một kỳ thi`, example: `I'll sit an English exam next month.` },
+      { id: 9, phrase: `achieve good grades`, meaning: `Đạt điểm cao`, example: `I work hard to achieve good grades.` },
+      { id: 10, phrase: `make steady progress`, meaning: `Tiến bộ đều đặn`, example: `I'm making steady progress in maths.` },
+      { id: 11, phrase: `set realistic goals`, meaning: `Đặt mục tiêu thực tế`, example: `I set realistic goals for each week.` },
+      { id: 12, phrase: `stick to a study schedule`, meaning: `Tuân thủ lịch học`, example: `I find it easier to stick to a study schedule in the morning.` },
+      { id: 13, phrase: `manage one's time effectively`, meaning: `Quản lý thời gian hiệu quả`, example: `I use a planner to manage my time effectively.` },
+      { id: 14, phrase: `break a task into steps`, meaning: `Chia nhiệm vụ thành các bước`, example: `I break difficult tasks into smaller steps.` },
+      { id: 15, phrase: `develop effective study habits`, meaning: `Hình thành thói quen học hiệu quả`, example: `I've developed effective study habits over time.` },
+      { id: 16, phrase: `stay focused on a task`, meaning: `Duy trì tập trung`, example: `A quiet room helps me stay focused on a task.` },
+      { id: 17, phrase: `avoid unnecessary distractions`, meaning: `Tránh xao nhãng không cần thiết`, example: `I turn off notifications to avoid unnecessary distractions.` },
+      { id: 18, phrase: `strike a balance between study and leisure`, meaning: `Cân bằng học tập và giải trí`, example: `I try to strike a balance between study and leisure.` },
+      { id: 19, phrase: `learn at one's own pace`, meaning: `Học theo nhịp độ của bản thân`, example: `Online courses let me learn at my own pace.` },
+      { id: 20, phrase: `seek feedback from teachers`, meaning: `Xin phản hồi từ giáo viên`, example: `I seek feedback from teachers after presentations.` },
+      { id: 21, phrase: `act on constructive feedback`, meaning: `Áp dụng phản hồi xây dựng`, example: `I try to act on constructive feedback.` },
+      { id: 22, phrase: `broaden one's knowledge`, meaning: `Mở rộng kiến thức`, example: `Reading widely broadens my knowledge.` },
+      { id: 23, phrase: `develop critical thinking skills`, meaning: `Phát triển tư duy phản biện`, example: `Debates help me develop critical thinking skills.` },
+      { id: 24, phrase: `apply theory to practice`, meaning: `Vận dụng lý thuyết vào thực hành`, example: `Experiments help me apply theory to practice.` },
+      { id: 25, phrase: `retain new information`, meaning: `Ghi nhớ thông tin mới`, example: `Short reviews help me retain new information.` },
+      { id: 26, phrase: `identify areas for improvement`, meaning: `Xác định điểm cần cải thiện`, example: `Feedback helps me identify areas for improvement.` },
+      { id: 27, phrase: `overcome learning difficulties`, meaning: `Vượt qua khó khăn học tập`, example: `I ask for help to overcome learning difficulties.` },
+      { id: 28, phrase: `build academic confidence`, meaning: `Xây dựng sự tự tin trong học tập`, example: `Group discussions help me build academic confidence.` },
+      { id: 29, phrase: `take responsibility for one's learning`, meaning: `Chịu trách nhiệm với việc học của mình`, example: `I try to take responsibility for my own learning.` },
+      { id: 30, phrase: `pursue further education`, meaning: `Tiếp tục học lên`, example: `I'd like to pursue further education abroad.` }
+    ];
+
+    const IDIOMS = [
+      { id: 1, phrase: `hit the books`, meaning: `Bắt đầu học nghiêm túc`, example: `I've got a test tomorrow, so I need to hit the books.` },
+      { id: 2, phrase: `learn the ropes`, meaning: `Học cách làm quen với việc mới`, example: `It took me a week to learn the ropes at my new school.` },
+      { id: 3, phrase: `get the hang of something`, meaning: `Dần biết cách làm một việc`, example: `I'm beginning to get the hang of algebra.` },
+      { id: 4, phrase: `a steep learning curve`, meaning: `Quá trình học ban đầu đòi hỏi nhiều nỗ lực`, example: `Learning to code was a steep learning curve for me.` },
+      { id: 5, phrase: `be on the same page`, meaning: `Thống nhất cách hiểu`, example: `We discuss the task to make sure we're on the same page.` },
+      { id: 6, phrase: `learn by heart`, meaning: `Học thuộc lòng`, example: `I used to learn new words by heart.` },
+      { id: 7, phrase: `rack one's brains`, meaning: `Vắt óc suy nghĩ`, example: `I racked my brains trying to solve the puzzle.` },
+      { id: 8, phrase: `go the extra mile`, meaning: `Nỗ lực hơn yêu cầu thông thường`, example: `My teacher always goes the extra mile to help us.` },
+      { id: 9, phrase: `think outside the box`, meaning: `Tư duy khác lối mòn`, example: `Project work encourages me to think outside the box.` },
+      { id: 10, phrase: `get something down to a fine art`, meaning: `Làm việc gì rất thành thạo`, example: `My friend has organising study notes down to a fine art.` },
+      { id: 11, phrase: `back to square one`, meaning: `Quay lại điểm xuất phát`, example: `When my method failed, I was back to square one.` },
+      { id: 12, phrase: `a light-bulb moment`, meaning: `Khoảnh khắc chợt hiểu ra`, example: `I had a light-bulb moment during the experiment.` },
+      { id: 13, phrase: `keep one's eye on the ball`, meaning: `Tập trung vào mục tiêu`, example: `During exam season, I try to keep my eye on the ball.` },
+      { id: 14, phrase: `learn something the hard way`, meaning: `Rút kinh nghiệm qua khó khăn`, example: `I learnt the hard way that last-minute revision doesn't work for me.` },
+      { id: 15, phrase: `a piece of cake`, meaning: `Rất dễ dàng`, example: `After plenty of practice, the quiz was a piece of cake.` }
+    ];
+
+    // =========================================================================
+    // 3. DATA: 12 SENTENCE PATTERNS
+    // =========================================================================
+    const SENTENCE_PATTERNS = [
+      {
+        num: 1, title: `Giới thiệu việc học hiện tại`,
+        b2: { pattern: `I'm currently studying …, with a particular interest in …`, example: `I'm currently studying science, with a particular interest in biology.` },
+        c1: { pattern: `At the moment, my studies are centred on …, although I'm also drawn to …`, example: `At the moment, my studies are centred on business, although I'm also drawn to psychology.` }
+      },
+      {
+        num: 2, title: `Nêu sở thích học tập`,
+        b2: { pattern: `I tend to enjoy … because …`, example: `I tend to enjoy English because I can use it outside class.` },
+        c1: { pattern: `What appeals to me most about … is the way it …`, example: `What appeals to me most about history is the way it connects past events with the present.` }
+      },
+      {
+        num: 3, title: `Miêu tả thói quen`,
+        b2: { pattern: `I usually make a point of … so that …`, example: `I usually make a point of reviewing my notes so that I don't fall behind.` },
+        c1: { pattern: `I've found that … helps me …, particularly when …`, example: `I've found that studying in short sessions helps me retain information, particularly when the topic is complex.` }
+      },
+      {
+        num: 4, title: `Giải thích lý do`,
+        b2: { pattern: `The main reason I … is that …`, example: `The main reason I study in the library is that it's quiet.` },
+        c1: { pattern: `What makes … worthwhile for me is …`, example: `What makes group work worthwhile for me is the opportunity to exchange perspectives.` }
+      },
+      {
+        num: 5, title: `Đưa ví dụ cụ thể`,
+        b2: { pattern: `For instance, when I …, I …`, example: `For instance, when I revise vocabulary, I make flashcards.` },
+        c1: { pattern: `One experience that illustrates this is …`, example: `One experience that illustrates this is a science project where I had to test my own predictions.` }
+      },
+      {
+        num: 6, title: `Nêu khó khăn và giải pháp`,
+        b2: { pattern: `I sometimes struggle with …, so I try to …`, example: `I sometimes struggle with pronunciation, so I try to record myself.` },
+        c1: { pattern: `While I find … demanding, I've learnt to manage it by …`, example: `While I find long reading tasks demanding, I've learnt to manage them by breaking texts into sections.` }
+      },
+      {
+        num: 7, title: `So sánh cách học`,
+        b2: { pattern: `I find … more effective than … because …`, example: `I find taking notes more effective than rereading because it keeps me engaged.` },
+        c1: { pattern: `Although … has its merits, I tend to favour …, given that …`, example: `Although online lessons have their merits, I tend to favour face-to-face classes, given that I can ask questions immediately.` }
+      },
+      {
+        num: 8, title: `Nói về sự thay đổi`,
+        b2: { pattern: `I used to …, but now I …`, example: `I used to study late at night, but now I study in the morning.` },
+        c1: { pattern: `My approach to … has shifted from … towards …`, example: `My approach to revision has shifted from passive reading towards testing myself on key ideas.` }
+      },
+      {
+        num: 9, title: `Thể hiện cân bằng`,
+        b2: { pattern: `On the one hand, …; on the other hand, …`, example: `On the one hand, studying alone is quiet; on the other hand, group work is more interactive.` },
+        c1: { pattern: `The advantage of … is …, though it does come at the cost of …`, example: `The advantage of online learning is flexibility, though it does come at the cost of less face-to-face interaction.` }
+      },
+      {
+        num: 10, title: `Miêu tả ảnh hưởng`,
+        b2: { pattern: `Thanks to …, I've become more …`, example: `Thanks to regular practice, I've become more confident in speaking.` },
+        c1: { pattern: `… has had a lasting impact on the way I …`, example: `Peer feedback has had a lasting impact on the way I approach writing tasks.` }
+      },
+      {
+        num: 11, title: `Nêu kế hoạch`,
+        b2: { pattern: `I'm hoping to … in order to …`, example: `I'm hoping to improve my English in order to study abroad.` },
+        c1: { pattern: `In the long run, I'd like to build on … by …`, example: `In the long run, I'd like to build on my language skills by taking a course in another language.` }
+      },
+      {
+        num: 12, title: `Đưa giả định`,
+        b2: { pattern: `If I had more time, I would …`, example: `If I had more time, I would take a photography course.` },
+        c1: { pattern: `Given the opportunity, I'd prioritise … over … because …`, example: `Given the opportunity, I'd prioritise practical projects over extra tests because they encourage independent thinking.` }
+      }
+    ];
+
+    // =========================================================================
+    // 4. DATA: SECTION E — APPLIED PRACTICE (5 QUESTIONS B1 -> B2 -> C1)
+    // =========================================================================
+    const APPLIED_PRACTICE = [
+      {
+        num: 1,
+        question: `What subject do you enjoy most?`,
+        path: `Môn học → lý do → trải nghiệm`,
+        b1: `I enjoy English most because it is useful. I like speaking with my classmates.`,
+        b2: `English is my favourite subject because it allows me to communicate with people from different countries. I particularly enjoy role-play activities in class.`,
+        c1: `What draws me to English is its practical value. For instance, being able to follow interviews or explain my own ideas in another language gives me a sense of achievement. It feels less like a school subject and more like a skill I can use for life.`,
+        upgrade: `B2: thêm công dụng và ví dụ; C1: đào sâu giá trị cá nhân bằng cách đối chiếu.`
+      },
+      {
+        num: 2,
+        question: `How do you usually prepare for exams?`,
+        path: `Thói quen → phương pháp → tác dụng`,
+        b1: `I read my notes and do practice exercises. I usually start a week before an exam.`,
+        b2: `I normally make a revision schedule and break the material into manageable sections. I also test myself instead of just rereading my notes.`,
+        c1: `I've become quite systematic about revision. I identify the areas I'm weakest in, then revisit them at intervals and test whether I can recall the main ideas. That gives me a clearer picture of what I actually know.`,
+        upgrade: `B2: cụ thể hóa phương pháp; C1: thêm cơ sở lựa chọn và đánh giá hiệu quả.`
+      },
+      {
+        num: 3,
+        question: `Do you prefer studying alone or with others?`,
+        path: `Lựa chọn → so sánh → điều kiện`,
+        b1: `I prefer studying alone because it is quiet. Sometimes I study with my friends.`,
+        b2: `I tend to study alone when I need to concentrate, but group study is useful for discussing difficult topics. It depends on the task.`,
+        c1: `It really depends on what I'm trying to achieve. When I need to absorb new material, I prefer working independently, whereas discussing a tricky concept with classmates helps me see it from different perspectives.`,
+        upgrade: `B2: đối chiếu hai cách học; C1: phân biệt mục tiêu và lợi ích theo tình huống.`
+      },
+      {
+        num: 4,
+        question: `What is the biggest challenge you face in your studies?`,
+        path: `Khó khăn → tác động → cách xử lý`,
+        b1: `I sometimes find maths difficult. I ask my teacher for help when I do not understand.`,
+        b2: `My main challenge is keeping up with maths when several topics are introduced at once. I try to revise after each lesson and ask for clarification when necessary.`,
+        c1: `I find it challenging to keep track of several interconnected concepts at the same time. Rather than memorising the rules, I try to understand why they work and apply them to a range of problems. That approach takes longer initially, but it helps me feel more confident.`,
+        upgrade: `B2: nêu tình huống và giải pháp; C1: giải thích sự đánh đổi và hiệu quả.`
+      },
+      {
+        num: 5,
+        question: `What would you like to study in the future?`,
+        path: `Dự định → lý do → lợi ích`,
+        b1: `I would like to study computer science because I enjoy technology. I want to learn how to make apps.`,
+        b2: `I'm hoping to study computer science in the future, particularly software development. I think it would help me create useful applications and improve my problem-solving skills.`,
+        c1: `Given the opportunity, I'd like to pursue computer science, with a focus on developing technology that addresses everyday problems. What appeals to me is the combination of creativity and logical thinking, rather than simply learning to write code.`,
+        upgrade: `B2: thu hẹp định hướng và lợi ích; C1: nêu động lực sâu hơn, không chỉ liệt kê mục tiêu.`
+      }
+    ];
+
+    // =========================================================================
+    // 5. DATA: 10 TOPICS, 60 QUESTIONS (CUES + C1 AUDIO + TRANSCRIPTS)
+    // =========================================================================
+    const QUESTION_TOPICS = [
+      {
+        id: `topic-1`,
+        num: `01`,
+        titleEn: `Current studies`,
+        titleVi: `Việc học hiện tại`,
+        usefulVocab: [`current studies`, `academic subject`, `learning objectives`, `undertake formal study`, `field of study`],
+        questions: [
+          {
+            num: `01`,
+            qEn: `Are you a student or do you work?`,
+            qVi: `Bạn đang đi học hay đi làm?`,
+            path: `Status → place or field.`,
+            cues: [`undertake formal study`, `academic institution`, `field of study`, `independent learner`, `long-term academic aspiration`],
+            c1Answer: `At the moment, I'm a full-time university student undertaking formal study in economics at a local academic institution. Although the coursework keeps me busy, I enjoy the flexibility of being an independent learner. Looking ahead, this degree aligns closely with my long-term academic aspiration of working in economic policy.`,
+            c1NoteVi: `Dùng cụm C1 "undertake formal study", "academic institution", "independent learner" và mở rộng tự nhiên sang định hướng tương lai.`
+          },
+          {
+            num: `02`,
+            qEn: `What are you studying at the moment?`,
+            qVi: `Hiện tại bạn đang học gì?`,
+            path: `Subject → specific focus.`,
+            cues: [`centred on`, `academic discipline`, `drawn to`, `intellectually stimulating`, `apply theory to practice`],
+            c1Answer: `At the moment, my studies are centred on business administration, although I'm also drawn to behavioural psychology. What I find particularly intellectually stimulating is examining how consumers actually make decisions. We frequently run small case studies that allow us to apply theory to practice.`,
+            c1NoteVi: `Áp dụng mẫu câu C1 số 1 ("my studies are centred on…, although I'm also drawn to…") kết hợp collocation "apply theory to practice".`
+          },
+          {
+            num: `03`,
+            qEn: `Where do you study?`,
+            qVi: `Bạn học ở đâu?`,
+            path: `Place → brief description.`,
+            cues: [`educational institution`, `learning resource`, `quiet space`, `sustain attention`, `collaborate`],
+            c1Answer: `I attend an educational institution right in the city centre, which makes my daily commute fairly manageable. The campus has recently upgraded its library into a bright, quiet space stocked with digital learning resources. It's the kind of environment where I can sustain attention for hours or collaborate with classmates on group projects.`,
+            c1NoteVi: `Trả lời ngắn gọn vị trí rồi miêu tả đặc điểm thực tế giúp việc học hiệu quả ("sustain attention", "collaborate").`
+          },
+          {
+            num: `04`,
+            qEn: `Why did you choose your school or course?`,
+            qVi: `Tại sao bạn chọn trường hoặc khóa học đó?`,
+            path: `Reason → personal benefit.`,
+            cues: [`make an informed choice`, `structured learning programme`, `transferable skill`, `career path`],
+            c1Answer: `Before enrolling, I spoke with several graduates so I could make an informed choice. What really convinced me was the structured learning programme, which balances theoretical lectures with real industry placements. I felt that combination would equip me with transferable skills for a resilient career path.`,
+            c1NoteVi: `Nêu cách ra quyết định ("make an informed choice") và giá trị lâu dài ("transferable skills", "career path").`
+          },
+          {
+            num: `05`,
+            qEn: `What do you like most about your studies?`,
+            qVi: `Bạn thích nhất điều gì trong việc học?`,
+            path: `Feature → personal example.`,
+            cues: [`engage in intellectual exchange`, `explore contrasting perspectives`, `educator`, `constructive support`],
+            c1Answer: `What appeals to me most is the opportunity to engage in intellectual exchange during small-group seminars. Our educators offer constructive support while encouraging us to explore contrasting perspectives on current issues. One experience that illustrates this was a heated debate on urban housing last semester, which completely reshaped my thinking.`,
+            c1NoteVi: `Sử dụng mẫu câu C1 số 2 & số 5 ("What appeals to me most…", "One experience that illustrates this…") cực kỳ tự nhiên.`
+          },
+          {
+            num: `06`,
+            qEn: `How long have you been studying there?`,
+            qVi: `Bạn đã học ở đó bao lâu rồi?`,
+            path: `Duration → change or experience.`,
+            cues: [`learn the ropes`, `make steady progress`, `independent learner`, `build academic confidence`],
+            c1Answer: `I've been studying there for just over two years now. During the first few months, it took me a while to learn the ropes and adjust to university expectations. Since then, however, I've made steady progress and gradually built up my academic confidence as an independent learner.`,
+            c1NoteVi: `Dùng thì hiện tại hoàn thành tiếp diễn chuẩn xác và lồng idiom "learn the ropes" đúng ngữ cảnh làm quen môi trường mới.`
+          }
+        ]
+      },
+      {
+        id: `topic-2`,
+        num: `02`,
+        titleEn: `Favourite subjects`,
+        titleVi: `Môn học yêu thích`,
+        usefulVocab: [`engaging`, `grasp a concept`, `apply theory to practice`, `intellectually stimulating`, `readily accessible`],
+        questions: [
+          {
+            num: `07`,
+            qEn: `What is your favourite subject?`,
+            qVi: `Môn học yêu thích của bạn là gì?`,
+            path: `Subject → reason.`,
+            cues: [`develop a nuanced understanding`, `intellectually stimulating`, `connects`, `everyday life`],
+            c1Answer: `I'd say psychology is my favourite subject because it's genuinely intellectually stimulating. What draws me to it is the way it helps me develop a nuanced understanding of human behaviour in everyday life. Rather than just memorising facts, I constantly recognise those patterns in real conversations.`,
+            c1NoteVi: `Thể hiện chiều sâu bằng cách đối chiếu giữa học vẹt và ứng dụng thực tế ("develop a nuanced understanding").`
+          },
+          {
+            num: `08`,
+            qEn: `What subject did you enjoy most as a child?`,
+            qVi: `Khi còn nhỏ bạn thích môn nào nhất?`,
+            path: `Past preference → memory.`,
+            cues: [`a light-bulb moment`, `apply theory to practice`, `engaging`, `elucidate`],
+            c1Answer: `Back in primary school, I was fascinated by science, mostly because our teacher made every lesson so engaging. I still remember having a real light-bulb moment during a simple experiment on plant growth. Seeing how sunlight changed the leaves helped me apply theory to practice at a very young age.`,
+            c1NoteVi: `Dùng quá khứ đơn tự nhiên kết hợp ký ức cụ thể và idiom "a light-bulb moment".`
+          },
+          {
+            num: `09`,
+            qEn: `Is there a subject you find particularly challenging?`,
+            qVi: `Có môn học nào bạn thấy đặc biệt khó không?`,
+            path: `Subject → specific difficulty.`,
+            cues: [`intellectually demanding`, `grasp a concept`, `steep learning curve`, `seek clarification`],
+            c1Answer: `Statistics has definitely been the most intellectually demanding subject for me. Dealing with abstract probability models involved a steep learning curve, and I initially struggled to grasp certain concepts. Whenever I hit a wall, I make a point of seeking clarification from my tutor right after class.`,
+            c1NoteVi: `Lồng ghép cặp từ C1/B2 ăn ý: "intellectually demanding", "steep learning curve", "grasp certain concepts", "seeking clarification".`
+          },
+          {
+            num: `10`,
+            qEn: `Do you prefer practical subjects or theoretical ones?`,
+            qVi: `Bạn thích môn thực hành hay lý thuyết hơn?`,
+            path: `Preference → comparison.`,
+            cues: [`merits`, `favour`, `apply theory to practice`, `retain information`],
+            c1Answer: `Although purely theoretical subjects have their merits for building a solid foundation, I tend to favour practical ones. Getting hands-on with a project helps me retain information far more effectively than passively reading a textbook. For me, applying theory to practice is what makes a lesson truly stick.`,
+            c1NoteVi: `Dùng mẫu câu so sánh C1 số 7 ("Although… has its merits, I tend to favour…") rất mượt.`
+          },
+          {
+            num: `11`,
+            qEn: `Has your favourite subject changed over time?`,
+            qVi: `Môn học yêu thích của bạn có thay đổi theo thời gian không?`,
+            path: `Past → present → reason.`,
+            cues: [`shifted from`, `uninspiring`, `engaging`, `professional trajectory`],
+            c1Answer: `Yes, quite noticeably. In secondary school, I found history rather uninspiring because it felt like memorising endless dates. Now, however, my preference has shifted towards social history, as I realise how past policies still shape our modern society and my own professional trajectory.`,
+            c1NoteVi: `Dùng mẫu câu nói về sự thay đổi C1 số 8 ("has shifted towards") và tính từ C1 "uninspiring".`
+          },
+          {
+            num: `12`,
+            qEn: `Is there a subject you would like to learn more about?`,
+            qVi: `Bạn muốn tìm hiểu thêm về môn nào không?`,
+            path: `Subject → curiosity or goal.`,
+            cues: [`given the opportunity`, `steep learning curve`, `devise a viable solution`, `broaden one's knowledge`],
+            c1Answer: `Given the opportunity, I'd love to explore environmental economics in greater depth. Climate policy involves a steep learning curve, yet understanding how financial incentives can help devise viable solutions to pollution fascinates me. It would certainly broaden my knowledge beyond my current major.`,
+            c1NoteVi: `Mở đầu bằng giả định C1 ("Given the opportunity, I'd love to…") và gắn mục tiêu học tập với vấn đề thực tế.`
+          }
+        ]
+      },
+      {
+        id: `topic-3`,
+        num: `03`,
+        titleEn: `Daily study habits`,
+        titleVi: `Thói quen học tập hàng ngày`,
+        usefulVocab: [`study routine`, `maintain concentration`, `set realistic goals`, `stick to a study schedule`, `sustain attention`],
+        questions: [
+          {
+            num: `13`,
+            qEn: `When do you usually study?`,
+            qVi: `Bạn thường học vào lúc nào?`,
+            path: `Time → reason.`,
+            cues: [`make a point of`, `sustain attention`, `cognitively fatigued`, `consistent learning practice`],
+            c1Answer: `I usually make a point of studying early in the morning, roughly between seven and ten. My mind feels freshest then, which allows me to sustain attention on complex reading without feeling cognitively fatigued. Keeping that consistent learning practice sets a productive tone for the rest of the day.`,
+            c1NoteVi: `Giải thích lý do sinh học rõ ràng bằng cụm C1 "sustain attention" và "cognitively fatigued".`
+          },
+          {
+            num: `14`,
+            qEn: `How much time do you spend studying each day?`,
+            qVi: `Bạn dành bao nhiêu thời gian học mỗi ngày?`,
+            path: `Duration → typical routine.`,
+            cues: [`have a heavy workload`, `study schedule`, `short sessions`, `strike a balance`],
+            c1Answer: `On an average weekday, I put in around three hours of focused self-study outside lectures, though that rises when I have a heavy workload before exams. Rather than cramming, I've found that breaking my study schedule into focused blocks helps me strike a balance between study and leisure.`,
+            c1NoteVi: `Kết hợp số liệu cụ thể (around three hours) với chiến lược quản lý thời gian ("strike a balance").`
+          },
+          {
+            num: `15`,
+            qEn: `Do you prefer studying in the morning or in the evening?`,
+            qVi: `Bạn thích học vào buổi sáng hay buổi tối?`,
+            path: `Preference → concentration.`,
+            cues: [`shifted from`, `maintain concentration`, `mentally exhausted`, `retain new information`],
+            c1Answer: `My preference has actually shifted from late-night sessions towards studying in the morning. When I used to revise at midnight, I was often mentally exhausted and struggled to retain new information. Nowadays, mornings give me far better clarity and allow me to maintain concentration effortlessly.`,
+            c1NoteVi: `So sánh quá khứ và hiện tại bằng "has shifted from… towards…" và "mentally exhausted".`
+          },
+          {
+            num: `16`,
+            qEn: `Where do you usually do your homework?`,
+            qVi: `Bạn thường làm bài tập về nhà ở đâu?`,
+            path: `Place → practical feature.`,
+            cues: [`independent coursework`, `avoid unnecessary distractions`, `stay focused on a task`, `learning resource`],
+            c1Answer: `I normally complete my independent coursework at a small desk in my bedroom because everything I need is within arm's reach. I keep the surface clear and leave my phone in another room to avoid unnecessary distractions. Having that dedicated corner immediately signals my brain to stay focused on a task.`,
+            c1NoteVi: `Dùng "independent coursework" thay cho "homework" và miêu tả thói quen thực tế rất tự nhiên.`
+          },
+          {
+            num: `17`,
+            qEn: `How do you organise your study time?`,
+            qVi: `Bạn sắp xếp thời gian học như thế nào?`,
+            path: `Method → example.`,
+            cues: [`strategic study plan`, `set realistic goals`, `break a task into steps`, `meet a deadline`],
+            c1Answer: `Every Sunday evening, I map out a strategic study plan for the coming week and set realistic goals for each module. For instance, if I have a long essay due, I break the task into manageable steps—researching, outlining, and drafting. That habit ensures I always meet deadlines without last-minute panic.`,
+            c1NoteVi: `Nêu trình tự rõ ràng với ví dụ cụ thể ("For instance…") và collocations chính xác.`
+          },
+          {
+            num: `18`,
+            qEn: `Do you take breaks while studying?`,
+            qVi: `Bạn có nghỉ giải lao khi học không?`,
+            path: `Answer → routine → benefit.`,
+            cues: [`cognitively fatigued`, `sustain attention`, `consolidate learning`, `keep one's eye on the ball`],
+            c1Answer: `Definitely—I'm a firm believer in short, structured breaks. After about fifty minutes of intense reading, I step away for ten minutes to stretch or grab a glass of water before I become cognitively fatigued. Ironically, pausing like that helps me consolidate learning and sustain attention over the entire afternoon.`,
+            c1NoteVi: `Trả lời dứt khoát ("Definitely") và giải thích nghịch lý tích cực của việc nghỉ ngơi.`
+          }
+        ]
+      },
+      {
+        id: `topic-4`,
+        num: `04`,
+        titleEn: `Learning methods`,
+        titleVi: `Phương pháp học tập`,
+        usefulVocab: [`retain information`, `revise material`, `learn at one's own pace`, `retrieve knowledge from memory`, `consolidate learning`],
+        questions: [
+          {
+            num: `19`,
+            qEn: `How do you usually learn new vocabulary?`,
+            qVi: `Bạn thường học từ vựng mới như thế nào?`,
+            path: `Method → concrete example.`,
+            cues: [`learn by heart`, `shifted from`, `retrieve knowledge from memory`, `apply knowledge`],
+            c1Answer: `My approach to vocabulary has shifted from learning lists by heart towards studying words in real context. For instance, whenever I encounter a useful collocation in an article, I note down the full sentence and test whether I can retrieve it from memory a few days later. Using the phrase in my own speaking helps me apply that knowledge naturally.`,
+            c1NoteVi: `Đưa idiom "learn by heart" một cách tự nhiên để đối chiếu cách học cũ với phương pháp mới.`
+          },
+          {
+            num: `20`,
+            qEn: `Do you prefer reading books or watching educational videos?`,
+            qVi: `Bạn thích đọc sách hay xem video học tập hơn?`,
+            path: `Preference → benefit.`,
+            cues: [`engage critically with texts`, `elucidate a complex concept`, `learn at one's own pace`, `annotated notes`],
+            c1Answer: `It really depends on the stage of learning I'm at. When a topic is completely new, short videos are brilliant because visuals elucidate a complex concept quickly and let me learn at my own pace. Once I understand the basics, however, I prefer books so I can engage critically with texts and write annotated notes in the margins.`,
+            c1NoteVi: `Tránh chọn cứng nhắc; phân tích tình huống rất thông minh ở mức C1 ("elucidate", "annotated notes").`
+          },
+          {
+            num: `21`,
+            qEn: `Do you like taking notes in class?`,
+            qVi: `Bạn có thích ghi chép trong lớp không?`,
+            path: `Answer → usefulness.`,
+            cues: [`process spoken information`, `annotated notes`, `lose track of details`, `revisit previously covered material`],
+            c1Answer: `Yes, I find it essential, though I've learnt not to transcribe every single word. Writing brief, annotated notes in my own words forces me to process spoken information actively during a lecture. Without them, I'd quickly lose track of details when I revisit previously covered material before exams.`,
+            c1NoteVi: `Dùng cụm C1 "process spoken information" và "revisit previously covered material" rất mượt.`
+          },
+          {
+            num: `22`,
+            qEn: `What helps you remember information?`,
+            qVi: `Điều gì giúp bạn ghi nhớ thông tin?`,
+            path: `Strategy → personal experience.`,
+            cues: [`internalise knowledge`, `engage in deliberate practice`, `retrieve knowledge from memory`, `consolidate learning`],
+            c1Answer: `Explaining a concept aloud in plain language is by far the most effective trick for me. When I try to teach a friend without looking at my textbook, I immediately see whether I've truly internalised the knowledge. Combining that with deliberate practice—like quick self-quizzes—helps me consolidate learning and retrieve key ideas faster.`,
+            c1NoteVi: `Lấy kỹ thuật Feynman làm trải nghiệm cá nhân, dùng từ "internalise knowledge" cực chuẩn.`
+          },
+          {
+            num: `23`,
+            qEn: `Do you enjoy learning things on your own?`,
+            qVi: `Bạn có thích tự học không?`,
+            path: `Answer → reason.`,
+            cues: [`independent learner`, `learn at one's own pace`, `take responsibility for one's learning`, `metacognitive skill`],
+            c1Answer: `I do, largely because being an independent learner gives me total control over my schedule and curiosity. I can learn at my own pace, spending extra hours on tricky sections while skimming familiar ones. Self-study also pushes me to take responsibility for my own learning, which builds strong metacognitive skills.`,
+            c1NoteVi: `Kết hợp collocation "take responsibility for one's learning" và từ C1 "metacognitive skills".`
+          },
+          {
+            num: `24`,
+            qEn: `Have you changed the way you study recently?`,
+            qVi: `Gần đây bạn có thay đổi cách học không?`,
+            path: `Previous approach → change → impact.`,
+            cues: [`reassess one's learning strategy`, `shifted from`, `revisit previously covered material`, `make steady progress`],
+            c1Answer: `Yes, I recently had to reassess my learning strategy after realising that passive rereading was wasting my time. My approach has shifted from highlighting pages to testing myself on core concepts every few days. That single change has had a lasting impact on my recall and helped me make steady progress.`,
+            c1NoteVi: `Đi đủ 3 chặng: trước đây → thay đổi → tác động ("reassess my learning strategy", "has had a lasting impact").`
+          }
+        ]
+      },
+      {
+        id: `topic-5`,
+        num: `05`,
+        titleEn: `Teachers & classmates`,
+        titleVi: `Thầy cô và bạn học`,
+        usefulVocab: [`seek clarification`, `collaborate`, `constructive feedback`, `offer constructive support`, `academic peer`],
+        questions: [
+          {
+            num: `25`,
+            qEn: `What do you like about your teachers?`,
+            qVi: `Bạn thích điều gì ở các thầy cô của mình?`,
+            path: `Quality → example.`,
+            cues: [`educator`, `go the extra mile`, `offer constructive support`, `elucidate`],
+            c1Answer: `What I admire most about my teachers is their willingness to go the extra mile when a student is struggling. Rather than simply pointing out errors, they offer constructive support and use everyday analogies to elucidate difficult theories. Having educators like that makes even intimidating subjects feel approachable.`,
+            c1NoteVi: `Lồng idiom "go the extra mile" tự nhiên để khen thầy cô, kết hợp từ C1 "educators", "elucidate".`
+          },
+          {
+            num: `26`,
+            qEn: `Who has helped you most with your studies?`,
+            qVi: `Ai đã giúp bạn nhiều nhất trong việc học?`,
+            path: `Person → contribution.`,
+            cues: [`lasting impact`, `provide guidance`, `act on constructive feedback`, `build academic confidence`],
+            c1Answer: `Without a doubt, my high-school English mentor has had the most lasting impact on the way I study. She consistently provided guidance on how to structure arguments clearly, and she taught me how to act on constructive feedback without taking criticism personally. Her encouragement really helped me build academic confidence.`,
+            c1NoteVi: `Áp dụng mẫu câu C1 số 10 ("has had the most lasting impact on the way I…") và collocations chuẩn.`
+          },
+          {
+            num: `27`,
+            qEn: `Do you like asking questions in class?`,
+            qVi: `Bạn có thích đặt câu hỏi trong lớp không?`,
+            path: `Answer → reason or situation.`,
+            cues: [`apprehensive`, `seek clarification`, `formulate probing questions`, `build academic confidence`],
+            c1Answer: `To be honest, I used to feel quite apprehensive about speaking up in a crowded lecture hall. Over time, though, I realised that seeking clarification immediately prevents small misunderstandings from snowballing. Nowadays, I try to formulate probing questions whenever a point sparks my curiosity.`,
+            c1NoteVi: `Thể hiện sự chuyển biến tâm lý tự nhiên ("apprehensive" → "formulate probing questions").`
+          },
+          {
+            num: `28`,
+            qEn: `Do you prefer studying alone or with classmates?`,
+            qVi: `Bạn thích học một mình hay cùng bạn học?`,
+            path: `Preference → contrast.`,
+            cues: [`independent learner`, `academic peer`, `engage in collaborative learning`, `explore contrasting perspectives`],
+            c1Answer: `It depends largely on the goal of the session. When I'm absorbing dense reading or drafting an essay, I work best as an independent learner in silence. However, when revising tricky case studies, engaging in collaborative learning with academic peers lets us explore contrasting perspectives and catch each other's blind spots.`,
+            c1NoteVi: `Phân tách tình huống rõ ràng, dùng đối lập "independent learner" vs "collaborative learning with academic peers".`
+          },
+          {
+            num: `29`,
+            qEn: `How often do you work on group projects?`,
+            qVi: `Bạn thường làm dự án nhóm bao lâu một lần?`,
+            path: `Frequency → example.`,
+            cues: [`collaborate`, `be on the same page`, `exchange ideas`, `devise a viable solution`],
+            c1Answer: `We collaborate on group assignments at least two or three times every semester. Last month, for example, four of us had to design a mock marketing campaign from scratch. We held a quick kick-off meeting first to make sure everyone was on the same page before exchanging ideas and devising a viable solution together.`,
+            c1NoteVi: `Dùng idiom "on the same page" chuẩn ngữ cảnh làm việc nhóm.`
+          },
+          {
+            num: `30`,
+            qEn: `What do you usually do when you need help with schoolwork?`,
+            qVi: `Bạn thường làm gì khi cần giúp đỡ về bài tập?`,
+            path: `Action → person or resource.`,
+            cues: [`take the initiative`, `reference material`, `academic peer`, `seek clarification`],
+            c1Answer: `First, I take the initiative to check reliable reference material or revisit my annotated notes to see if I missed something obvious. If I'm still stuck after twenty minutes, I'll message an academic peer or drop by my lecturer's office hours to seek clarification. That two-step habit saves everyone time.`,
+            c1NoteVi: `Nêu quy trình xử lý 2 bước logic: tự tra cứu trước ("take the initiative", "reference material") rồi mới hỏi.`
+          }
+        ]
+      },
+      {
+        id: `topic-6`,
+        num: `06`,
+        titleEn: `Learning environment`,
+        titleVi: `Môi trường học tập`,
+        usefulVocab: [`learning resource`, `quiet space`, `avoid distractions`, `sustain attention`, `maintain concentration`],
+        questions: [
+          {
+            num: `31`,
+            qEn: `Do you like the place where you study?`,
+            qVi: `Bạn có thích nơi mình học không?`,
+            path: `Answer → feature.`,
+            cues: [`stay focused on a task`, `avoid unnecessary distractions`, `natural light`, `study routine`],
+            c1Answer: `Yes, I'm quite attached to my study corner at home. It sits right beside a window with plenty of natural light, which keeps me alert without straining my eyes. Because I keep the desk clutter-free, it's effortless to avoid unnecessary distractions and settle straight into my study routine.`,
+            c1NoteVi: `Trả lời gần gũi, miêu tả chi tiết ánh sáng và bàn học giúp "avoid unnecessary distractions".`
+          },
+          {
+            num: `32`,
+            qEn: `What is your classroom like?`,
+            qVi: `Lớp học của bạn như thế nào?`,
+            path: `Description → detail.`,
+            cues: [`instructional session`, `educational technology`, `engage in collaborative learning`, `exchange ideas`],
+            c1Answer: `Most of our instructional sessions take place in mid-sized seminar rooms rather than huge lecture theatres. They're equipped with modern educational technology—such as interactive screens—and the desks are arranged in small clusters. That layout naturally encourages us to exchange ideas and engage in collaborative learning.`,
+            c1NoteVi: `Nâng cấp từ vựng cơ sở vật chất: "instructional sessions", "educational technology", "collaborative learning".`
+          },
+          {
+            num: `33`,
+            qEn: `Do you prefer studying at home or in a library?`,
+            qVi: `Bạn thích học ở nhà hay thư viện hơn?`,
+            path: `Preference → comparison.`,
+            cues: [`merits`, `favour`, `sustain attention`, `reference material`],
+            c1Answer: `Although studying at home has its merits in terms of comfort and convenience, I tend to favour the university library when I have serious deadlines. Being surrounded by other focused students creates subtle peer accountability that helps me sustain attention. Plus, having print reference material right beside me is a huge bonus.`,
+            c1NoteVi: `Áp dụng mẫu câu C1 số 7 ("Although… has its merits, I tend to favour…") với lý do tâm lý ("peer accountability").`
+          },
+          {
+            num: `34`,
+            qEn: `What do you need to concentrate when studying?`,
+            qVi: `Bạn cần gì để tập trung khi học?`,
+            path: `Condition → explanation.`,
+            cues: [`maintain concentration`, `avoid unnecessary distractions`, `sustain attention`, `study schedule`],
+            c1Answer: `For me, maintaining concentration boils down to two simple conditions: minimal background noise and zero phone notifications. Even a brief pop-up message breaks my train of thought and makes it harder to sustain attention on dense reading. Putting my phone on silent in another room works wonders.`,
+            c1NoteVi: `Câu trả lời súc tích, thực tế, giải thích cơ chế bị phân tâm rõ ràng.`
+          },
+          {
+            num: `35`,
+            qEn: `Do you like studying in quiet places?`,
+            qVi: `Bạn có thích học ở những nơi yên tĩnh không?`,
+            path: `Answer → effect.`,
+            cues: [`process spoken information`, `cognitively fatigued`, `grasp a concept`, `noise-cancelling`],
+            c1Answer: `Absolutely—silence makes a dramatic difference to how deeply I absorb information. When there's loud chatter around me, I quickly become cognitively fatigued because my brain has to filter out competing sounds. A calm environment lets me grasp complex concepts in half the time.`,
+            c1NoteVi: `Liên hệ tiếng ồn với "cognitively fatigued" — cách diễn đạt học thuật tự nhiên ở mức C1.`
+          },
+          {
+            num: `36`,
+            qEn: `If you could change your study space, what would you change?`,
+            qVi: `Nếu có thể thay đổi góc học tập, bạn sẽ thay đổi gì?`,
+            path: `Change → practical benefit.`,
+            cues: [`given the opportunity`, `ergonomic`, `cognitively fatigued`, `maintain concentration`],
+            c1Answer: `Given the opportunity, I'd invest in a much more ergonomic chair and a slightly larger desk. Right now, my back starts aching after a couple of hours, which leaves me distracted and cognitively fatigued. Having proper physical support would help me maintain concentration comfortably during long revision blocks.`,
+            c1NoteVi: `Dùng cấu trúc giả định C1 "Given the opportunity, I'd…" với cải tiến rất thực tế.`
+          }
+        ]
+      },
+      {
+        id: `topic-7`,
+        num: `07`,
+        titleEn: `Technology & online learning`,
+        titleVi: `Công nghệ và học trực tuyến`,
+        usefulVocab: [`digital resources`, `online courses`, `verify information`, `educational technology`, `asynchronous learning module`],
+        questions: [
+          {
+            num: `37`,
+            qEn: `Do you use technology for your studies?`,
+            qVi: `Bạn có sử dụng công nghệ để học tập không?`,
+            path: `Device or tool → purpose.`,
+            cues: [`educational technology`, `digital device`, `annotated notes`, `carry out research`],
+            c1Answer: `Yes, educational technology is woven into almost everything I do academically. I rely on my laptop—my main digital device—to carry out research, organise annotated notes in cloud folders, and track upcoming deadlines. Without digital tools, managing reading lists across five modules would be chaotic.`,
+            c1NoteVi: `Nâng cấp "computer" thành "digital device" và "educational technology" cực kỳ tự nhiên.`
+          },
+          {
+            num: `38`,
+            qEn: `What educational apps do you find useful?`,
+            qVi: `Bạn thấy ứng dụng học tập nào hữu ích?`,
+            path: `App or type → actual use.`,
+            cues: [`retain new information`, `revisit previously covered material`, `retrieve knowledge from memory`, `study routine`],
+            c1Answer: `I'm a big fan of spaced-repetition flashcard apps like Anki. They automatically schedule when I need to revisit previously covered material, right before I'm about to forget it. Building ten minutes of flashcard review into my daily study routine has dramatically improved how well I retain new information and retrieve it from memory.`,
+            c1NoteVi: `Nêu tên app cụ thể (Anki) rồi giải thích cơ chế bằng cụm C1 "revisit previously covered material".`
+          },
+          {
+            num: `39`,
+            qEn: `Do you enjoy taking online classes?`,
+            qVi: `Bạn có thích tham gia lớp học trực tuyến không?`,
+            path: `Answer → reason.`,
+            cues: [`asynchronous learning module`, `learn at one's own pace`, `cost of`, `engage in intellectual exchange`],
+            c1Answer: `I have mixed feelings about them. The clear advantage of an asynchronous learning module is flexibility—I can learn at my own pace and replay tricky explanations. However, that convenience does come at the cost of spontaneous classroom energy, and it's harder to engage in genuine intellectual exchange through a screen.`,
+            c1NoteVi: `Dùng mẫu câu cân bằng C1 số 9 ("The advantage of… is…, though it does come at the cost of…").`
+          },
+          {
+            num: `40`,
+            qEn: `How do you use the internet to learn new things?`,
+            qVi: `Bạn sử dụng Internet để học điều mới như thế nào?`,
+            path: `Activity → example.`,
+            cues: [`investigate a question systematically`, `reference material`, `elucidate`, `scrutinise sources`],
+            c1Answer: `Whenever a topic sparks my curiosity, I use the internet to investigate the question systematically rather than just skimming social media. For example, I'll watch a university lecture on YouTube to elucidate the core idea, then look up peer-reviewed reference material while making sure to scrutinise my sources carefully.`,
+            c1NoteVi: `Kết hợp các động từ học thuật C1: "investigate… systematically", "elucidate", "scrutinise sources".`
+          },
+          {
+            num: `41`,
+            qEn: `Do you ever use AI tools to support your learning?`,
+            qVi: `Bạn có từng dùng công cụ AI hỗ trợ học tập không?`,
+            path: `Experience → use → check output.`,
+            cues: [`elucidate a complex concept`, `verify information`, `scrutinise sources`, `misconception`],
+            c1Answer: `Occasionally, yes—mainly as an interactive study partner to elucidate a complex concept or quiz me before a test. That said, AI tools can occasionally introduce subtle misconceptions, so I never copy their output blindly. I always verify the information and scrutinise sources against my official textbooks.`,
+            c1NoteVi: `Thể hiện tư duy phản biện C1: dùng AI đúng cách + kiểm chứng ("verify information", "scrutinise sources", "misconceptions").`
+          },
+          {
+            num: `42`,
+            qEn: `What do you prefer about face-to-face classes?`,
+            qVi: `Bạn thích điều gì ở lớp học trực tiếp?`,
+            path: `Feature → interaction or benefit.`,
+            cues: [`favour`, `seek clarification`, `exchange ideas`, `maintain concentration`],
+            c1Answer: `Above all, I favour face-to-face classes for the immediacy of human interaction. If a concept feels confusing, I can catch the lecturer's eye and seek clarification on the spot, or exchange ideas with a classmate right next to me. Being physically present in a room also makes it far easier to maintain concentration.`,
+            c1NoteVi: `Dùng "favour" + nhấn mạnh tương tác tức thời và khả năng tập trung.`
+          }
+        ]
+      },
+      {
+        id: `topic-8`,
+        num: `08`,
+        titleEn: `Homework, tests & examinations`,
+        titleVi: `Bài tập, bài kiểm tra và kỳ thi`,
+        usefulVocab: [`meet deadlines`, `sit an exam`, `revise for an exam`, `high-stakes examination`, `formative assessment`],
+        questions: [
+          {
+            num: `43`,
+            qEn: `Do you usually have a lot of homework?`,
+            qVi: `Bạn có thường có nhiều bài tập về nhà không?`,
+            path: `Amount → example.`,
+            cues: [`have a heavy workload`, `independent coursework`, `meet a deadline`, `manage one's time effectively`],
+            c1Answer: `It comes in waves, though towards mid-semester I definitely have a heavy workload. Alongside weekly problem sets, we're often juggling essays and independent coursework. As long as I manage my time effectively and start early, I can usually meet every deadline without sacrificing sleep.`,
+            c1NoteVi: `Cách mở đầu rất tự nhiên ("It comes in waves") + chuỗi collocation chuẩn về khối lượng bài tập.`
+          },
+          {
+            num: `44`,
+            qEn: `How do you feel before an exam?`,
+            qVi: `Bạn cảm thấy thế nào trước kỳ thi?`,
+            path: `Feeling → reason.`,
+            cues: [`apprehensive`, `high-stakes examination`, `retrieve knowledge from memory`, `keep one's eye on the ball`],
+            c1Answer: `Before a high-stakes examination, I naturally feel a little apprehensive, mostly because I worry I might struggle to retrieve knowledge from memory under time pressure. However, a bit of nerves actually sharpens my focus and reminds me to keep my eye on the ball during the final few days of revision.`,
+            c1NoteVi: `Dùng "apprehensive" thay cho "worried" và idiom "keep my eye on the ball" hợp ngữ cảnh.`
+          },
+          {
+            num: `45`,
+            qEn: `How do you normally prepare for tests?`,
+            qVi: `Bạn thường chuẩn bị cho bài kiểm tra như thế nào?`,
+            path: `Routine → method.`,
+            cues: [`strategic study plan`, `identify areas for improvement`, `revisit previously covered material`, `learn something the hard way`],
+            c1Answer: `I learnt the hard way in high school that last-minute cramming doesn't work, so now I follow a strategic study plan. About two weeks before sitting an exam, I review past papers to identify areas for improvement and revisit previously covered material under timed conditions. That gives me a realistic gauge of my readiness.`,
+            c1NoteVi: `Lồng idiom "learnt the hard way" từ nguồn vào trải nghiệm thật — cực kỳ tự nhiên.`
+          },
+          {
+            num: `46`,
+            qEn: `Do you prefer written exams or oral tests?`,
+            qVi: `Bạn thích thi viết hay kiểm tra nói hơn?`,
+            path: `Preference → strength.`,
+            cues: [`articulate ideas in writing`, `provide a reasoned response`, `merits`, `retrieve knowledge`],
+            c1Answer: `Although oral tests are lively, I tend to favour written exams because they give me breathing room to organise my thoughts. I find it easier to articulate complex ideas in writing and provide a reasoned response when I have a few minutes to draft an outline first.`,
+            c1NoteVi: `Đối chiếu khéo léo giữa thi nói và thi viết bằng cụm C1 "articulate complex ideas in writing" và "provide a reasoned response".`
+          },
+          {
+            num: `47`,
+            qEn: `Are you satisfied with your recent academic results?`,
+            qVi: `Bạn có hài lòng với kết quả học tập gần đây không?`,
+            path: `Assessment → explanation.`,
+            cues: [`academic achievement`, `make steady progress`, `consistent learning practice`, `learning outcome`],
+            c1Answer: `Overall, yes—I'm quite pleased with my recent academic achievements, especially in modules that demanded consistent writing. More than the grades themselves, I'm encouraged by the steady progress I've made through consistent learning practice, which shows in much stronger learning outcomes this term.`,
+            c1NoteVi: `Phân biệt giữa điểm số bề nổi và "learning outcomes" — góc nhìn chín chắn chuẩn C1.`
+          },
+          {
+            num: `48`,
+            qEn: `What do you do when you get a result you are unhappy with?`,
+            qVi: `Bạn làm gì khi nhận kết quả không như mong muốn?`,
+            path: `Response → improvement strategy.`,
+            cues: [`seek feedback from teachers`, `identify areas for improvement`, `misconception`, `reassess one's learning strategy`],
+            c1Answer: `Once the initial disappointment passes, I treat a disappointing grade as a diagnostic tool. I'll review the paper closely and seek feedback from my teacher to pinpoint any underlying misconceptions. From there, I identify specific areas for improvement and reassess my learning strategy before the next assessment.`,
+            c1NoteVi: `Chuỗi từ vựng C1 cực đắt: "diagnostic tool", "underlying misconceptions", "reassess my learning strategy".`
+          }
+        ]
+      },
+      {
+        id: `topic-9`,
+        num: `09`,
+        titleEn: `Motivation & challenges`,
+        titleVi: `Động lực và khó khăn`,
+        usefulVocab: [`perseverance`, `make progress`, `overcome difficulties`, `demonstrate perseverance`, `be stretched thin`],
+        questions: [
+          {
+            num: `49`,
+            qEn: `What motivates you to study?`,
+            qVi: `Điều gì thúc đẩy bạn học tập?`,
+            path: `Motivation → personal goal.`,
+            cues: [`long-term academic aspiration`, `broaden one's knowledge`, `transferable skill`, `career path`],
+            c1Answer: `My main driver isn't just exam grades, but a genuine desire to broaden my knowledge and prepare for my future career path. Keeping my long-term academic aspiration in mind reminds me why even tedious assignments matter—they're steadily equipping me with transferable skills I'll actually use after graduation.`,
+            c1NoteVi: `Nêu động lực nội tại dài hạn bằng "long-term academic aspiration" và "transferable skills".`
+          },
+          {
+            num: `50`,
+            qEn: `Do you sometimes find it difficult to concentrate?`,
+            qVi: `Đôi khi bạn có thấy khó tập trung không?`,
+            path: `Situation → solution.`,
+            cues: [`be stretched thin`, `maintain concentration`, `break a task into steps`, `avoid unnecessary distractions`],
+            c1Answer: `Certainly, especially during weeks when I feel stretched thin across multiple deadlines and part-time commitments. Whenever my attention starts drifting, I step back, mute notifications to avoid unnecessary distractions, and break the task into small, twenty-minute steps. Finishing one tiny step usually restores my momentum.`,
+            c1NoteVi: `Dùng cụm C1 "feel stretched thin" cực tự nhiên cho tình trạng quá tải.`
+          },
+          {
+            num: `51`,
+            qEn: `What do you do when a subject is difficult?`,
+            qVi: `Bạn làm gì khi một môn học khó?`,
+            path: `Strategy → example.`,
+            cues: [`overcome learning difficulties`, `demonstrate perseverance`, `seek clarification`, `grasp a concept`],
+            c1Answer: `When I encounter an intellectually demanding topic, I try to demonstrate perseverance instead of avoiding it. For example, last term I struggled to grasp a concept in macroeconomics, so I watched two alternative tutorials and sought clarification from a classmate. Hearing the same idea explained from a fresh angle usually helps me overcome those learning difficulties.`,
+            c1NoteVi: `Dùng ví dụ thực tế ngắn gọn kết hợp "demonstrate perseverance" và "overcome those learning difficulties".`
+          },
+          {
+            num: `52`,
+            qEn: `How do you stay motivated when studying alone?`,
+            qVi: `Bạn duy trì động lực khi tự học như thế nào?`,
+            path: `Method → benefit.`,
+            cues: [`set realistic goals`, `make steady progress`, `learning objective`, `keep one's eye on the ball`],
+            c1Answer: `I stay motivated by setting realistic goals for every single session rather than staring at a massive syllabus. Having a concrete learning objective—like mastering ten idioms or finishing one section—gives me an immediate sense of achievement. Seeing myself make steady progress helps me keep my eye on the ball even on quiet weekends.`,
+            c1NoteVi: `Trả lời đúng trọng tâm tự học: chia mục tiêu nhỏ ("learning objective") để thấy tiến bộ.`
+          },
+          {
+            num: `53`,
+            qEn: `Do you feel proud when you learn something new?`,
+            qVi: `Bạn có thấy tự hào khi học được điều mới không?`,
+            path: `Feeling → real achievement.`,
+            cues: [`a steep learning curve`, `get the hang of something`, `build academic confidence`, `internalise knowledge`],
+            c1Answer: `Definitely—few feelings match the satisfaction of finally getting the hang of something after a steep learning curve. For instance, when I wrote my first working data-analysis script after days of errors, it genuinely boosted my academic confidence. Moments like that confirm I've truly internalised the knowledge.`,
+            c1NoteVi: `Kết hợp hai idiom nguồn ("get the hang of something" + "a steep learning curve") cực kỳ nhuần nhuyễn.`
+          },
+          {
+            num: `54`,
+            qEn: `How do you balance study with your free time?`,
+            qVi: `Bạn cân bằng học tập với thời gian rảnh như thế nào?`,
+            path: `Routine → example.`,
+            cues: [`strike a balance between study and leisure`, `stick to a study schedule`, `cognitively fatigued`, `burnout`],
+            c1Answer: `I try to treat rest as part of my routine rather than something I earn only after exhaustion. By sticking to a clear study schedule during weekdays, I can strike a healthy balance between study and leisure. For instance, I keep Sunday afternoons completely free for sport and friends so I don't start Monday cognitively fatigued.`,
+            c1NoteVi: `Dùng collocation "strike a balance between study and leisure" và giải thích hợp lý.`
+          }
+        ]
+      },
+      {
+        id: `topic-10`,
+        num: `10`,
+        titleEn: `Future study & lifelong learning`,
+        titleVi: `Học tập tương lai & học suốt đời`,
+        usefulVocab: [`pursue further education`, `career path`, `transferable skills`, `professional trajectory`, `long-term academic aspiration`],
+        questions: [
+          {
+            num: `55`,
+            qEn: `What would you like to study in the future?`,
+            qVi: `Bạn muốn học gì trong tương lai?`,
+            path: `Field or course → reason.`,
+            cues: [`given the opportunity`, `pursue`, `professional trajectory`, `transfer learning to new contexts`],
+            c1Answer: `Given the opportunity, I'd like to study data science alongside public policy. What appeals to me is learning how to transfer quantitative skills to real social contexts, rather than treating coding as an isolated exercise. I believe that interdisciplinary mix would open up a meaningful professional trajectory.`,
+            c1NoteVi: `Dùng cấu trúc C1 "Given the opportunity, I'd like to…" và cụm "transfer… to real social contexts".`
+          },
+          {
+            num: `56`,
+            qEn: `Do you have any plans for further education?`,
+            qVi: `Bạn có dự định học lên không?`,
+            path: `Plan → aspiration.`,
+            cues: [`pursue further education`, `in the long run`, `long-term academic aspiration`, `demonstrate expertise in`],
+            c1Answer: `Yes, in the long run, I'm hoping to pursue further education by completing a master's degree once I've gained two years of work experience. Working first will clarify which niche I want to demonstrate expertise in, turning that degree into a deliberate step towards my long-term academic aspirations.`,
+            c1NoteVi: `Dùng mẫu câu C1 số 11 ("In the long run…") và lý luận chín chắn về việc đi làm trước khi học thạc sĩ.`
+          },
+          {
+            num: `57`,
+            qEn: `Would you like to study in another country?`,
+            qVi: `Bạn có muốn học ở một quốc gia khác không?`,
+            path: `Preference → potential benefit.`,
+            cues: [`undertake formal study`, `explore contrasting perspectives`, `independent learner`, `broaden one's knowledge`],
+            c1Answer: `I would love to undertake formal study abroad for at least a year. Beyond the academic training itself, living in an unfamiliar culture pushes you to become a far more resourceful, independent learner. Engaging with international classmates would also let me explore contrasting perspectives and broaden my worldview.`,
+            c1NoteVi: `Mở rộng lợi ích vượt ra ngoài bằng cấp: tự lập + đa góc nhìn ("explore contrasting perspectives").`
+          },
+          {
+            num: `58`,
+            qEn: `What new skill would you like to learn?`,
+            qVi: `Bạn muốn học kỹ năng mới nào?`,
+            path: `Skill → application.`,
+            cues: [`refine one's skills`, `transferable skill`, `articulate a viewpoint`, `professional trajectory`],
+            c1Answer: `I'd really like to refine my skills in public speaking and persuasive storytelling. It's a classic transferable skill that helps whether you're pitching a project at work or explaining research to a non-specialist audience. Being able to articulate a viewpoint calmly under pressure can transform anyone's professional trajectory.`,
+            c1NoteVi: `Nâng cấp từ "skill" lên "transferable skill" và "articulate a viewpoint".`
+          },
+          {
+            num: `59`,
+            qEn: `Which of your current subjects might be useful in your future job?`,
+            qVi: `Môn học hiện tại nào có thể hữu ích cho nghề nghiệp tương lai của bạn?`,
+            path: `Subject → future use.`,
+            cues: [`research methods`, `evaluate evidence critically`, `devise a viable solution`, `transfer learning to new contexts`],
+            c1Answer: `Without question, my research methods module will be invaluable in my future career. It trains us to evaluate evidence critically and design surveys properly rather than jumping to conclusions. Being able to transfer that analytical learning to workplace contexts will help me devise viable solutions for real clients.`,
+            c1NoteVi: `Kết nối môn học cụ thể với năng lực tư duy phản biện nơi công sở ("evaluate evidence critically").`
+          },
+          {
+            num: `60`,
+            qEn: `Do you think you will continue learning new things after leaving school?`,
+            qVi: `Bạn có nghĩ mình sẽ tiếp tục học những điều mới sau khi rời trường không?`,
+            path: `Answer → personal plan.`,
+            cues: [`metacognitive skill`, `consistent learning practice`, `adapt a study method`, `professional trajectory`],
+            c1Answer: `Definitely—formal graduation is really just the beginning of self-directed learning. Industries evolve so fast today that maintaining a consistent learning practice is essential if you want to stay relevant. Thanks to the metacognitive skills I've built at university, I'm confident I can adapt my study methods to whatever comes next.`,
+            c1NoteVi: `Kết thúc trọn vẹn bằng "metacognitive skills" và "adapt my study methods" — chuẩn tư duy học tập suốt đời.`
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 6. STATE & PERSISTENCE
+    // =========================================================================
+    const DEFAULT_STATE = {
+      activeView: `overview`,
+      voiceAccent: `en-GB`,
+      speechRate: `1.0`,
+      vocabSearch: ``,
+      vocabLearned: {},       // key: "1-common" | "1-b2" | "1-c1" -> true
+      collocLearned: {},      // key: id -> true
+      idiomLearned: {},       // key: id -> true
+      appliedDrafts: {},      // key: 1..5 -> string
+      selfEval: {
+        fcStrong: ``, fcImprove: ``,
+        lrStrong: ``, lrImprove: ``,
+        grStrong: ``, grImprove: ``,
+        prStrong: ``, prImprove: ``
+      },
+      questionAnswers: {},    // key: "01".."60" -> string
+      questionDone: {},       // key: "01".."60" -> true
+      transcriptVisible: {}   // key: "01".."60" -> boolean (default true)
+    };
+
+    let appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+    let activeAudioBtn = null;
+    let availableVoices = [];
+    let saveTimer = null;
+
+    // Build flat ordered list of views for Next / Prev navigation
+    const ORDERED_VIEWS = [
+      { id: `overview`, code: `00`, group: `Tổng quan`, title: `Lộ trình & Hướng dẫn học` },
+      { id: `vocab-1`, code: `I.1`, group: `I. Từ vựng`, title: `Quá trình học & tiếp thu (01–15)` },
+      { id: `vocab-2`, code: `I.2`, group: `I. Từ vựng`, title: `Môi trường & kết quả (16–30)` },
+      { id: `vocab-3`, code: `I.3`, group: `I. Từ vựng`, title: `Động lực & thói quen (31–45)` },
+      { id: `vocab-4`, code: `I.4`, group: `I. Từ vựng`, title: `Tương tác & kỹ năng (46–60)` },
+      { id: `collocations`, code: `II.A`, group: `II. Cấu trúc & Phương pháp`, title: `30 Collocations cố định` },
+      { id: `idioms`, code: `II.B`, group: `II. Cấu trúc & Phương pháp`, title: `15 Thành ngữ (Idioms)` },
+      { id: `patterns`, code: `II.C`, group: `II. Cấu trúc & Phương pháp`, title: `12 Hệ thống Mẫu câu B2–C1` },
+      { id: `development`, code: `II.D`, group: `II. Cấu trúc & Phương pháp`, title: `Phương pháp A–R–D–C & Tiêu chí` },
+      { id: `applied`, code: `II.E`, group: `II. Cấu trúc & Phương pháp`, title: `Thực hành nâng cấp B1 → B2 → C1` }
+    ];
+    QUESTION_TOPICS.forEach(function (t) {
+      ORDERED_VIEWS.push({
+        id: t.id,
+        code: `T` + t.num,
+        group: `III. 60 Câu hỏi theo Topic`,
+        title: t.num + `. ` + t.titleVi
+      });
+    });
+
+    // =========================================================================
+    // 7. HELPERS: ESCAPE, TOAST, PERSISTENCE
+    // =========================================================================
+    function escHtml(str) {
+      if (str === null || str === undefined) return ``;
+      return String(str)
+        .replace(/&/g, `&amp;`)
+        .replace(/</g, `&lt;`)
+        .replace(/>/g, `&gt;`)
+        .replace(/"/g, `&quot;`)
+        .replace(/'/g, `&#39;`);
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById(`toast-banner`);
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add(`show`);
+      clearTimeout(el._timer);
+      el._timer = setTimeout(function () {
+        el.classList.remove(`show`);
+      }, 3200);
+    }
+
+    function persistStateSoon() {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(async function () {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+          try {
+            await window.notebookAppApi.setAppState(appState);
+          } catch (err) {
+            // Silently ignore transient save errors in preview
+          }
+        }
+      }, 250);
+    }
+
+    async function persistStateNow() {
+      clearTimeout(saveTimer);
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === `function`) {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (err) {
+          // Silently ignore
+        }
+      }
+    }
+
+    // =========================================================================
+    // 8. WEB SPEECH API AUDIO ENGINE
+    // =========================================================================
+    function loadVoices() {
+      if (!(`speechSynthesis` in window)) return;
+      availableVoices = window.speechSynthesis.getVoices() || [];
+    }
+
+    function pickEnglishVoice(accent) {
+      if (!availableVoices.length) loadVoices();
+      const target = accent === `en-US` ? `en-US` : `en-GB`;
+      let match = availableVoices.find(function (v) {
+        return v.lang && v.lang.toLowerCase() === target.toLowerCase();
+      });
+      if (!match) {
+        match = availableVoices.find(function (v) {
+          return v.lang && v.lang.toLowerCase().startsWith(`en`);
+        });
+      }
+      return match || null;
+    }
+
+    function clearPlayingBtn() {
+      if (activeAudioBtn) {
+        activeAudioBtn.classList.remove(`playing`);
+        if (activeAudioBtn.dataset.defaultLabel) {
+          const span = activeAudioBtn.querySelector(`.audio-btn-label`);
+          if (span) span.textContent = activeAudioBtn.dataset.defaultLabel;
+        }
+        activeAudioBtn = null;
+      }
+    }
+
+    function stopSpeech() {
+      if (`speechSynthesis` in window) {
+        window.speechSynthesis.cancel();
+      }
+      clearPlayingBtn();
+    }
+
+    function speakText(text, btn) {
+      if (!(`speechSynthesis` in window)) {
+        showToast(`Trình duyệt hiện tại không hỗ trợ đọc giọng nói (SpeechSynthesis). Bạn hãy đọc phần chữ và transcript hiển thị bên dưới nhé!`);
+        return;
+      }
+
+      // Toggle off if clicking the currently playing button
+      if (btn && activeAudioBtn === btn && window.speechSynthesis.speaking) {
+        stopSpeech();
+        return;
+      }
+
+      stopSpeech();
+
+      const cleanText = String(text).replace(/\s*\/\s*/g, `, `).trim();
+      const utter = new SpeechSynthesisUtterance(cleanText);
+      const voice = pickEnglishVoice(appState.voiceAccent);
+      if (voice) utter.voice = voice;
+      utter.lang = appState.voiceAccent || `en-GB`;
+      utter.rate = parseFloat(appState.speechRate) || 1.0;
+
+      if (btn) {
+        activeAudioBtn = btn;
+        btn.classList.add(`playing`);
+        const span = btn.querySelector(`.audio-btn-label`);
+        if (span) {
+          if (!btn.dataset.defaultLabel) btn.dataset.defaultLabel = span.textContent;
+          span.textContent = `Đang phát… (Dừng)`;
+        }
+      }
+
+      utter.onend = function () {
+        clearPlayingBtn();
+      };
+      utter.onerror = function () {
+        clearPlayingBtn();
+        showToast(`Không thể phát âm thanh trên thiết bị này. Bạn hãy luyện đọc theo transcript bên dưới nhé!`);
+      };
+
+      try {
+        window.speechSynthesis.speak(utter);
+      } catch (e) {
+        clearPlayingBtn();
+        showToast(`Trình phát giọng nói tạm thời không khả dụng.`);
+      }
+    }
+
+    function speakFromData(btn) {
+      if (!btn) return;
+      const text = btn.getAttribute(`data-speak`) || ``;
+      speakText(text, btn);
+    }
+
+    function updateAudioSetting(key, val) {
+      if (key === `accent`) appState.voiceAccent = val;
+      if (key === `rate`) appState.speechRate = val;
+      persistStateSoon();
+      showToast(key === `accent` ? `Đã đổi giọng đọc sang ` + val : `Đã đổi tốc độ đọc sang ` + val + `×`);
+    }
+
+    // =========================================================================
+    // 9. PROGRESS & NAVIGATION
+    // =========================================================================
+    function computeProgress() {
+      // Total trackable lexical items: 60 vocab groups (counted per card or 60) + 30 collocs + 15 idioms = 105
+      let vocabCardsDone = 0;
+      VOCAB_GROUPS.forEach(function (g) {
+        g.items.forEach(function (it) {
+          if (appState.vocabLearned[String(it.num)]) vocabCardsDone++;
+        });
+      });
+      let collocsDone = Object.keys(appState.collocLearned).filter(function (k) { return appState.collocLearned[k]; }).length;
+      let idiomsDone = Object.keys(appState.idiomLearned).filter(function (k) { return appState.idiomLearned[k]; }).length;
+      const lexicalDone = vocabCardsDone + collocsDone + idiomsDone;
+      const lexicalTotal = 60 + 30 + 15; // 105
+
+      let qDone = 0;
+      QUESTION_TOPICS.forEach(function (t) {
+        t.questions.forEach(function (q) {
+          const hasText = (appState.questionAnswers[q.num] || ``).trim().length >= 10;
+          if (appState.questionDone[q.num] || hasText) qDone++;
+        });
+      });
+      const qTotal = 60;
+      const pct = Math.round(((lexicalDone + qDone) / (lexicalTotal + qTotal)) * 100);
+      return { lexicalDone: lexicalDone, lexicalTotal: lexicalTotal, qDone: qDone, qTotal: qTotal, pct: pct };
+    }
+
+    function updateProgressUI() {
+      const p = computeProgress();
+      const pctEl = document.getElementById(`sidebar-progress-pct`);
+      const fillEl = document.getElementById(`sidebar-progress-fill`);
+      const vEl = document.getElementById(`stat-vocab-done`);
+      const qEl = document.getElementById(`stat-q-done`);
+      if (pctEl) pctEl.textContent = p.pct + `%`;
+      if (fillEl) fillEl.style.width = p.pct + `%`;
+      if (vEl) vEl.textContent = p.lexicalDone + `/` + p.lexicalTotal;
+      if (qEl) qEl.textContent = p.qDone + `/` + p.qTotal;
+    }
+
+    function renderSidebarNav() {
+      const nav = document.getElementById(`nav-tree`);
+      if (!nav) return;
+
+      const groups = [];
+      const seen = {};
+      ORDERED_VIEWS.forEach(function (v) {
+        if (!seen[v.group]) {
+          seen[v.group] = { name: v.group, items: [] };
+          groups.push(seen[v.group]);
+        }
+        seen[v.group].items.push(v);
+      });
+
+      let html = ``;
+      groups.forEach(function (g) {
+        html += `<div>`;
+        html += `<div class="nav-group-label">` + escHtml(g.name) + `</div>`;
+        html += `<div class="nav-list">`;
+        g.items.forEach(function (item) {
+          const isActive = appState.activeView === item.id;
+          let badge = ``;
+          if (item.id.startsWith(`topic-`)) {
+            const topicObj = QUESTION_TOPICS.find(function (t) { return t.id === item.id; });
+            if (topicObj) {
+              let doneInTopic = 0;
+              topicObj.questions.forEach(function (q) {
+                const hasText = (appState.questionAnswers[q.num] || ``).trim().length >= 10;
+                if (appState.questionDone[q.num] || hasText) doneInTopic++;
+              });
+              badge = `<span class="nav-count">` + doneInTopic + `/6</span>`;
+            }
+          } else if (item.id.startsWith(`vocab-`)) {
+            const grp = VOCAB_GROUPS.find(function (vg) { return vg.id === item.id; });
+            if (grp) {
+              let doneInGrp = 0;
+              grp.items.forEach(function (it) {
+                if (appState.vocabLearned[String(it.num)]) doneInGrp++;
+              });
+              badge = `<span class="nav-count">` + doneInGrp + `/15</span>`;
+            }
+          } else if (item.id === `collocations`) {
+            const cDone = Object.keys(appState.collocLearned).filter(function (k) { return appState.collocLearned[k]; }).length;
+            badge = `<span class="nav-count">` + cDone + `/30</span>`;
+          } else if (item.id === `idioms`) {
+            const iDone = Object.keys(appState.idiomLearned).filter(function (k) { return appState.idiomLearned[k]; }).length;
+            badge = `<span class="nav-count">` + iDone + `/15</span>`;
+          }
+
+          html += `<button type="button" class="nav-item` + (isActive ? ` active` : ``) + `" onclick="navigateTo('` + item.id + `')">`
+            + `<span class="nav-item-main"><span class="index-num">` + escHtml(item.code) + `</span><span>` + escHtml(item.title) + `</span></span>`
+            + badge
+            + `</button>`;
+        });
+        html += `</div></div>`;
+      });
+
+      nav.innerHTML = html;
+
+      // Update mobile topbar label
+      const currentObj = ORDERED_VIEWS.find(function (v) { return v.id === appState.activeView; });
+      const mobileLbl = document.getElementById(`mobile-active-label`);
+      if (mobileLbl && currentObj) {
+        mobileLbl.textContent = currentObj.code + ` · ` + currentObj.title;
+      }
+    }
+
+    function navigateTo(viewId) {
+      stopSpeech();
+      appState.activeView = viewId;
+      renderSidebarNav();
+      renderContent();
+      toggleSidebar(false);
+      persistStateSoon();
+      window.scrollTo({ top: 0, behavior: `smooth` });
+      const pane = document.getElementById(`content-pane`);
+      if (pane) pane.focus({ preventScroll: true });
+    }
+
+    function toggleSidebar(open) {
+      const sb = document.getElementById(`sidebar`);
+      const bd = document.getElementById(`drawer-backdrop`);
+      if (!sb || !bd) return;
+      if (open) {
+        sb.classList.add(`open`);
+        bd.classList.add(`open`);
+      } else {
+        sb.classList.remove(`open`);
+        bd.classList.remove(`open`);
+      }
+    }
+
+    // =========================================================================
+    // 10. VIEW RENDERERS
+    // =========================================================================
+    function renderPager(viewId) {
+      const idx = ORDERED_VIEWS.findIndex(function (v) { return v.id === viewId; });
+      const prev = idx > 0 ? ORDERED_VIEWS[idx - 1] : null;
+      const next = idx >= 0 && idx < ORDERED_VIEWS.length - 1 ? ORDERED_VIEWS[idx + 1] : null;
+      let html = `<div class="section-pager">`;
+      if (prev) {
+        html += `<button type="button" class="btn btn-secondary" onclick="navigateTo('` + prev.id + `')">← ` + escHtml(prev.code + ` · ` + prev.title) + `</button>`;
+      } else {
+        html += `<span></span>`;
+      }
+      if (next) {
+        html += `<button type="button" class="btn btn-primary" onclick="navigateTo('` + next.id + `')">Tiếp theo: ` + escHtml(next.code + ` · ` + next.title) + ` →</button>`;
+      }
+      html += `</div>`;
+      return html;
+    }
+
+    function renderOverview() {
+      const p = computeProgress();
+      return `
+        <div class="dossier-bar">
+          <span class="dossier-pill">BÀI GIẢNG IELTS</span>
+          <span class="dossier-meta">SPEAKING PART 1 · TOPIC 03: STUDY</span>
+        </div>
+        <h1 class="page-title">Chinh phục Topic Study: Từ nền tảng B1 lên B2–C1</h1>
+        <p class="standfirst">Lộ trình học tương tác cùng Thầy giáo IELTS — Nghe chuẩn, hiểu sâu, viết lại thành câu trả lời của riêng bạn</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Lời thầy dặn</span>
+          <p class="teacher-text">
+            Chào em! Trong IELTS Speaking Part 1, <strong>Study (Học tập)</strong> là chủ đề gần như chắc chắn gặp nếu em còn đang đi học. Đừng cố học thuộc lòng câu trả lời mẫu như một cái máy. Hãy dùng bài giảng này theo 3 bước: <strong>(1) Nghe và nâng cấp từ vựng</strong> ở Phần I &amp; II, <strong>(2) Nghe mẫu C1 và soi transcript</strong> ở Phần III để học cách nối ý tự nhiên, và <strong>(3) Tự viết lại câu trả lời bằng trải nghiệm thật của em</strong> ngay trong khung thực hành!
+          </p>
+        </div>
+
+        <div class="overview-grid">
+          <div class="figure-card">
+            <div class="stat-label">Ngân hàng Từ vựng</div>
+            <div class="stat-value">60 × 3</div>
+            <div style="font-size:0.85rem;color:var(--on-surface-variant);">60 cụm từ đi từ Common → B2 → C1, có âm thanh phát âm cả từ và câu ví dụ.</div>
+          </div>
+          <div class="figure-card">
+            <div class="stat-label">Collocations &amp; Idioms</div>
+            <div class="stat-value">30 + 15</div>
+            <div style="font-size:0.85rem;color:var(--on-surface-variant);">30 cụm từ cố định, 15 thành ngữ tự nhiên và 12 mẫu câu B2–C1 kèm phần nghe.</div>
+          </div>
+          <div class="figure-card">
+            <div class="stat-label">Ngân hàng Câu hỏi</div>
+            <div class="stat-value">10 Topic · 60 Câu</div>
+            <div style="font-size:0.85rem;color:var(--on-surface-variant);">Mỗi câu có từ gợi ý, audio C1, transcript phân tích và ô viết lại câu trả lời.</div>
+          </div>
+          <div class="figure-card">
+            <div class="stat-label">Tiến độ của bạn</div>
+            <div class="stat-value">` + p.pct + `%</div>
+            <div style="font-size:0.85rem;color:var(--positive);font-weight:600;">Đã thuộc ` + p.lexicalDone + `/105 mục từ vựng · ` + p.qDone + `/60 câu hỏi</div>
+          </div>
+        </div>
+
+        <div class="figure-card" style="margin-top:var(--space-lg);">
+          <h2 style="font-family:var(--font-headline);margin:0 0 var(--space-sm);font-size:1.25rem;">Cách sử dụng bài giảng hiệu quả nhất</h2>
+          <ol style="margin:0;padding-left:1.25rem;display:flex;flex-direction:column;gap:0.5rem;">
+            <li><strong>Chọn tốc độ và giọng đọc</strong> ở cột bên trái (Anh–Anh hoặc Anh–Mỹ; 0.85× nếu mới luyện nghe hoặc 1.0× chuẩn).</li>
+            <li><strong>Học theo tháp từ vựng (Phần I):</strong> Mỗi thẻ có 3 cấp độ. Hãy bấm nghe cả từ lẫn câu ví dụ để quen nhịp điệu, sau đó đánh dấu <em>Đã thuộc</em>.</li>
+            <li><strong>Nắm chắc bộ công cụ (Phần II):</strong> Ôn 30 Collocations, 15 Idioms (chỉ dùng khi thật tự nhiên), 12 Mẫu câu, mô hình A–R–D–C và thực hành nâng cấp 5 câu B1 → C1.</li>
+            <li><strong>Luyện 60 câu hỏi (Phần III):</strong> Nghe câu hỏi, nhìn từ gợi ý, bấm nghe câu trả lời C1 (có thể ẩn transcript trước khi nghe!), rồi viết lại phiên bản thật của chính em. Hệ thống tự động lưu bài và kiểm tra xem em đã dùng được những từ gợi ý nào.</li>
+          </ol>
+          <div style="margin-top:var(--space-md);display:flex;flex-wrap:wrap;gap:var(--space-sm);">
+            <button type="button" class="btn btn-primary" onclick="navigateTo('vocab-1')">Bắt đầu Phần I: Từ vựng →</button>
+            <button type="button" class="btn btn-secondary" onclick="navigateTo('topic-1')">Vào thẳng Phần III: 60 Câu hỏi →</button>
+          </div>
+        </div>
+        ` + renderPager(`overview`);
+    }
+
+    function renderVocabGroup(groupId) {
+      const grp = VOCAB_GROUPS.find(function (g) { return g.id === groupId; });
+      if (!grp) return ``;
+      const q = (appState.vocabSearch || ``).trim().toLowerCase();
+      const filtered = grp.items.filter(function (it) {
+        if (!q) return true;
+        return (
+          it.common.word.toLowerCase().includes(q) ||
+          it.common.meaning.toLowerCase().includes(q) ||
+          it.b2.word.toLowerCase().includes(q) ||
+          it.b2.meaning.toLowerCase().includes(q) ||
+          it.c1.word.toLowerCase().includes(q) ||
+          it.c1.meaning.toLowerCase().includes(q)
+        );
+      });
+
+      let html = `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN I · TỪ VỰNG</span>
+          <span class="dossier-meta">` + escHtml(grp.code + ` · ` + grp.rangeLabel + ` · ` + grp.titleEn) + `</span>
+        </div>
+        <h1 class="page-title">` + escHtml(grp.titleVi) + `</h1>
+        <p class="standfirst">So sánh trực tiếp Common → B2 → C1 · Bấm nút loa để nghe phát âm từ và câu ví dụ</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Mẹo của thầy</span>
+          <p class="teacher-text">
+            Đừng học từ C1 một cách rời rạc. Hãy nghe từ nền tảng (Common) trước, rồi nghe cách nâng lên B2 và C1 trong <strong>câu ví dụ hoàn chỉnh</strong> để thấy từ đó đi cùng giới từ và danh từ nào.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="field-group">
+            <label for="vocab-search-input" class="field-label">Tìm nhanh trong nhóm từ vựng này</label>
+            <input id="vocab-search-input" type="text" class="input-control" value="` + escHtml(appState.vocabSearch) + `" placeholder="Nhập tiếng Anh hoặc nghĩa tiếng Việt…" oninput="handleVocabSearch(this.value)">
+          </div>
+          <button type="button" class="btn btn-secondary" onclick="handleVocabSearch('')">Xóa lọc</button>
+        </div>
+      `;
+
+      if (!filtered.length) {
+        html += `<div class="figure-card"><p style="margin:0;">Không tìm thấy từ vựng nào khớp với từ khóa <strong>` + escHtml(appState.vocabSearch) + `</strong>. Hãy bấm "Xóa lọc" để xem lại toàn bộ 15 từ.</p></div>`;
+      } else {
+        html += `<div class="vocab-list">`;
+        filtered.forEach(function (it) {
+          const isDone = !!appState.vocabLearned[String(it.num)];
+          const numStr = it.num < 10 ? `0` + it.num : String(it.num);
+          const progSpeak = it.common.word + `. ` + it.b2.word + `. ` + it.c1.word + `.`;
+
+          html += `
+            <article class="vocab-card">
+              <div class="vocab-card-header">
+                <div style="display:flex;align-items:center;gap:var(--space-sm);">
+                  <span class="index-num">#` + numStr + `</span>
+                  <strong style="font-size:1rem;">` + escHtml(it.common.word) + ` → ` + escHtml(it.c1.word) + `</strong>
+                </div>
+                <div style="display:flex;align-items:center;gap:var(--space-xs);flex-wrap:wrap;">
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(progSpeak) + `" onclick="speakFromData(this)">
+                    <i data-lucide="volume-2" aria-hidden="true" style="width:15px;height:15px;"></i>
+                    <span class="audio-btn-label">Nghe cả 3 cấp</span>
+                  </button>
+                  <button type="button" class="btn-check` + (isDone ? ` done` : ``) + `" onclick="toggleVocabDone(` + it.num + `)">
+                    <i data-lucide="check" aria-hidden="true" style="width:15px;height:15px;"></i>
+                    <span>` + (isDone ? `Đã thuộc` : `Đánh dấu thuộc`) + `</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="vocab-tiers">
+                ` + renderVocabTier(`Common`, `tier-common`, `tier-tag-common`, it.common) + `
+                ` + renderVocabTier(`B2 Level`, `tier-b2`, `tier-tag-b2`, it.b2) + `
+                ` + renderVocabTier(`C1 Level`, `tier-c1`, `tier-tag-c1`, it.c1) + `
+              </div>
+            </article>
+          `;
+        });
+        html += `</div>`;
+      }
+
+      html += renderPager(groupId);
+      return html;
+    }
+
+    function renderVocabTier(label, tierClass, tagClass, dataObj) {
+      return `
+        <div class="vocab-tier ` + tierClass + `">
+          <div class="tier-badge-row">
+            <span class="tier-tag ` + tagClass + `">` + escHtml(label) + `</span>
+            <button type="button" class="btn-audio" data-speak="` + escHtml(dataObj.word) + `" onclick="speakFromData(this)" aria-label="Nghe từ ` + escHtml(dataObj.word) + `">
+              <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+              <span class="audio-btn-label">Nghe từ</span>
+            </button>
+          </div>
+          <div>
+            <div class="word-en">` + escHtml(dataObj.word) + `</div>
+            <div class="word-vi">` + escHtml(dataObj.meaning) + `</div>
+          </div>
+          <div class="example-box">
+            <div class="example-en">“ ` + escHtml(dataObj.example) + ` ”</div>
+            <div>
+              <button type="button" class="btn-audio" data-speak="` + escHtml(dataObj.example) + `" onclick="speakFromData(this)" aria-label="Nghe ví dụ">
+                <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                <span class="audio-btn-label">Nghe ví dụ</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCollocations() {
+      let html = `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN II.A</span>
+          <span class="dossier-meta">COLLOCATION BANK · 30 CỤM TỪ CỐ ĐỊNH</span>
+        </div>
+        <h1 class="page-title">30 Collocations chuẩn xác cho Topic Study</h1>
+        <p class="standfirst">Tiêu chí Lexical Resource (25%) đánh giá rất cao việc dùng đúng cụm từ kết hợp tự nhiên</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Lời thầy</span>
+          <p class="teacher-text">
+            Trong tiếng Anh không nói <em>"do an exam"</em> hay <em>"follow a schedule"</em> gượng gạo — giám khảo muốn nghe <strong>sit an exam</strong>, <strong>stick to a study schedule</strong>, <strong>strike a balance</strong>. Hãy bấm nghe cả cụm và câu ví dụ để quen ngữ điệu nối âm nhé!
+          </p>
+        </div>
+
+        <div class="phrase-grid">
+      `;
+
+      COLLOCATIONS.forEach(function (c) {
+        const isDone = !!appState.collocLearned[String(c.id)];
+        const numStr = c.id < 10 ? `0` + c.id : String(c.id);
+        html += `
+          <article class="phrase-card">
+            <div class="phrase-top">
+              <div>
+                <span class="index-num">` + numStr + `</span>
+                <div class="word-en">` + escHtml(c.phrase) + `</div>
+                <div class="word-vi">` + escHtml(c.meaning) + `</div>
+              </div>
+              <button type="button" class="btn-check` + (isDone ? ` done` : ``) + `" onclick="togglePhraseDone('colloc', ` + c.id + `)" aria-label="Đánh dấu thuộc collocation ` + escHtml(c.phrase) + `">
+                <i data-lucide="check" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span>` + (isDone ? `Đã thuộc` : `Thuộc`) + `</span>
+              </button>
+            </div>
+            <div class="example-en">Ví dụ: “ ` + escHtml(c.example) + ` ”</div>
+            <div class="phrase-actions">
+              <button type="button" class="btn-audio" data-speak="` + escHtml(c.phrase) + `" onclick="speakFromData(this)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span class="audio-btn-label">Nghe cụm từ</span>
+              </button>
+              <button type="button" class="btn-audio" data-speak="` + escHtml(c.example) + `" onclick="speakFromData(this)">
+                <i data-lucide="play" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span class="audio-btn-label">Nghe ví dụ</span>
+              </button>
+            </div>
+          </article>
+        `;
+      });
+
+      html += `</div>` + renderPager(`collocations`);
+      return html;
+    }
+
+    function renderIdioms() {
+      let html = `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN II.B</span>
+          <span class="dossier-meta">IDIOM BANK · 15 THÀNH NGỮ TỰ NHIÊN</span>
+        </div>
+        <h1 class="page-title">15 Thành ngữ (Idioms) dùng đúng ngữ cảnh</h1>
+        <p class="standfirst">Giúp bài nói có màu sắc bản ngữ — nhưng tuyệt đối không nhồi nhét</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Lưu ý quan trọng</span>
+          <p class="teacher-text">
+            <strong>Thành ngữ chỉ hữu ích khi tự nhiên và đúng ngữ cảnh.</strong> Không cố đưa thành ngữ vào mọi câu trả lời. Trong 1 phần thi Part 1 kéo dài 4–5 phút, chỉ cần dùng 1–2 thành ngữ thật mượt (như <em>a steep learning curve</em> hoặc <em>get the hang of something</em>) là đã rất ấn tượng!
+          </p>
+        </div>
+
+        <div class="phrase-grid">
+      `;
+
+      IDIOMS.forEach(function (idItem) {
+        const isDone = !!appState.idiomLearned[String(idItem.id)];
+        const numStr = idItem.id < 10 ? `0` + idItem.id : String(idItem.id);
+        html += `
+          <article class="phrase-card">
+            <div class="phrase-top">
+              <div>
+                <span class="index-num">` + numStr + `</span>
+                <div class="word-en">` + escHtml(idItem.phrase) + `</div>
+                <div class="word-vi">` + escHtml(idItem.meaning) + `</div>
+              </div>
+              <button type="button" class="btn-check` + (isDone ? ` done` : ``) + `" onclick="togglePhraseDone('idiom', ` + idItem.id + `)" aria-label="Đánh dấu thuộc idiom ` + escHtml(idItem.phrase) + `">
+                <i data-lucide="check" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span>` + (isDone ? `Đã thuộc` : `Thuộc`) + `</span>
+              </button>
+            </div>
+            <div class="example-en">Ví dụ: “ ` + escHtml(idItem.example) + ` ”</div>
+            <div class="phrase-actions">
+              <button type="button" class="btn-audio" data-speak="` + escHtml(idItem.phrase) + `" onclick="speakFromData(this)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span class="audio-btn-label">Nghe thành ngữ</span>
+              </button>
+              <button type="button" class="btn-audio" data-speak="` + escHtml(idItem.example) + `" onclick="speakFromData(this)">
+                <i data-lucide="play" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span class="audio-btn-label">Nghe ví dụ</span>
+              </button>
+            </div>
+          </article>
+        `;
+      });
+
+      html += `</div>` + renderPager(`idioms`);
+      return html;
+    }
+
+    function renderPatterns() {
+      let html = `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN II.C</span>
+          <span class="dossier-meta">SENTENCE PATTERN BANK · 12 MẪU CÂU B2–C1</span>
+        </div>
+        <h1 class="page-title">12 Hệ thống Mẫu câu Giao tiếp Học thuật</h1>
+        <p class="standfirst">Linh hoạt hóa cấu trúc ngữ pháp (Grammatical Range) từ B2 lên C1 qua 12 chức năng nói</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Cách dùng</span>
+          <p class="teacher-text">
+            Hãy bấm nghe cả ví dụ B2 và C1 ở mỗi chức năng. Chú ý cách câu C1 dùng mệnh đề danh từ (<em>What appeals to me most…</em>), câu nhượng bộ (<em>Although… has its merits…</em>), hay cụm đảo nhấn mạnh để câu nói có chiều sâu tự nhiên.
+          </p>
+        </div>
+      `;
+
+      SENTENCE_PATTERNS.forEach(function (sp) {
+        const numStr = sp.num < 10 ? `0` + sp.num : String(sp.num);
+        html += `
+          <article class="pattern-card">
+            <div class="pattern-head">
+              <span class="index-num">` + numStr + `</span>
+              <h2 class="pattern-title">` + escHtml(sp.title) + `</h2>
+            </div>
+            <div class="pattern-compare">
+              <div class="pattern-col">
+                <div class="tier-badge-row">
+                  <span class="tier-tag tier-tag-b2">B2 Structure</span>
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(sp.b2.example) + `" onclick="speakFromData(this)">
+                    <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                    <span class="audio-btn-label">Nghe ví dụ B2</span>
+                  </button>
+                </div>
+                <div class="pattern-formula">` + escHtml(sp.b2.pattern) + `</div>
+                <div class="example-en">“ ` + escHtml(sp.b2.example) + ` ”</div>
+              </div>
+              <div class="pattern-col">
+                <div class="tier-badge-row">
+                  <span class="tier-tag tier-tag-c1">C1 Structure</span>
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(sp.c1.example) + `" onclick="speakFromData(this)">
+                    <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                    <span class="audio-btn-label">Nghe ví dụ C1</span>
+                  </button>
+                </div>
+                <div class="pattern-formula">` + escHtml(sp.c1.pattern) + `</div>
+                <div class="example-en">“ ` + escHtml(sp.c1.example) + ` ”</div>
+              </div>
+            </div>
+          </article>
+        `;
+      });
+
+      html += renderPager(`patterns`);
+      return html;
+    }
+
+    function renderDevelopment() {
+      const ardcFull = `Yes, I do. I find it useful because it allows me to communicate with more people. For instance, I can follow short English videos without subtitles. That makes learning it much more rewarding.`;
+      const chunkExample = `I prefer studying in the library, because it's usually quiet, and I can concentrate on my work.`;
+
+      return `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN II.D</span>
+          <span class="dossier-meta">ANSWER DEVELOPMENT · PHƯƠNG PHÁP TRIỂN KHAI Ý</span>
+        </div>
+        <h1 class="page-title">Phương pháp Phát triển Câu trả lời &amp; 4 Tiêu chí chấm</h1>
+        <p class="standfirst">Nói tự nhiên, đúng trọng tâm, đủ ý và có nhịp điệu ngắt nghỉ rõ ràng</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Nguyên tắc vàng</span>
+          <p class="teacher-text">
+            Part 1 không yêu cầu một bài diễn thuyết dài, cũng không bắt buộc lúc nào cũng đủ 4 câu. Với câu hỏi ngắn, <strong>A + R</strong> hoặc <strong>A + D</strong> đã rất tròn trịa; yếu tố quyết định là độ tự nhiên và liên kết mạch lạc.
+          </p>
+        </div>
+
+        <div class="figure-card" style="margin-bottom:var(--space-lg);">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-sm);margin-bottom:var(--space-sm);">
+            <h2 style="font-family:var(--font-headline);margin:0;font-size:1.25rem;">I. Mô hình A–R–D–C (Answer – Reason – Detail – Close)</h2>
+            <button type="button" class="btn-audio" data-speak="` + escHtml(ardcFull) + `" onclick="speakFromData(this)">
+              <i data-lucide="play" aria-hidden="true" style="width:14px;height:14px;"></i>
+              <span class="audio-btn-label">Nghe câu trả lời hoàn chỉnh</span>
+            </button>
+          </div>
+          <p style="margin:0 0 var(--space-sm);color:var(--secondary);font-weight:600;">Câu hỏi minh họa: “Do you enjoy studying English?”</p>
+          <div class="dossier-table-wrap">
+            <table class="dossier-table">
+              <thead>
+                <tr>
+                  <th>Bước</th>
+                  <th>Vai trò</th>
+                  <th>Ví dụ minh họa</th>
+                  <th>Nghe</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>A – Answer</strong></td>
+                  <td>Trả lời trực tiếp, không vòng vo.</td>
+                  <td><em>Yes, I do.</em></td>
+                  <td><button type="button" class="btn-audio" data-speak="Yes, I do." onclick="speakFromData(this)"><i data-lucide="volume-2" aria-hidden="true" style="width:13px;height:13px;"></i><span class="audio-btn-label">Nghe</span></button></td>
+                </tr>
+                <tr>
+                  <td><strong>R – Reason</strong></td>
+                  <td>Nêu lý do cụ thể.</td>
+                  <td><em>I find it useful because it allows me to communicate with more people.</em></td>
+                  <td><button type="button" class="btn-audio" data-speak="I find it useful because it allows me to communicate with more people." onclick="speakFromData(this)"><i data-lucide="volume-2" aria-hidden="true" style="width:13px;height:13px;"></i><span class="audio-btn-label">Nghe</span></button></td>
+                </tr>
+                <tr>
+                  <td><strong>D – Detail</strong></td>
+                  <td>Thêm ví dụ, trải nghiệm hoặc hệ quả.</td>
+                  <td><em>For instance, I can follow short English videos without subtitles.</em></td>
+                  <td><button type="button" class="btn-audio" data-speak="For instance, I can follow short English videos without subtitles." onclick="speakFromData(this)"><i data-lucide="volume-2" aria-hidden="true" style="width:13px;height:13px;"></i><span class="audio-btn-label">Nghe</span></button></td>
+                </tr>
+                <tr>
+                  <td><strong>C – Close</strong></td>
+                  <td>Kết thúc tự nhiên bằng cảm nhận (tùy chọn).</td>
+                  <td><em>That makes learning it much more rewarding.</em></td>
+                  <td><button type="button" class="btn-audio" data-speak="That makes learning it much more rewarding." onclick="speakFromData(this)"><i data-lucide="volume-2" aria-hidden="true" style="width:13px;height:13px;"></i><span class="audio-btn-label">Nghe</span></button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="figure-card" style="margin-bottom:var(--space-lg);">
+          <h2 style="font-family:var(--font-headline);margin:0 0 var(--space-sm);font-size:1.25rem;">II. Chọn hướng phát triển theo loại câu hỏi</h2>
+          <div class="dossier-table-wrap">
+            <table class="dossier-table">
+              <thead>
+                <tr><th>Dạng câu hỏi</th><th>Hướng phát triển</th><th>Ví dụ ý</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>What / Which?</strong></td><td>Answer → Detail → Reason</td><td>Favourite subject → biology → practical experiments.</td></tr>
+                <tr><td><strong>Do you / Would you?</strong></td><td>Answer → Reason → Example</td><td>Yes → flexibility → revision videos.</td></tr>
+                <tr><td><strong>How often / How long?</strong></td><td>Frequency / Duration → Context</td><td>Every evening → before dinner.</td></tr>
+                <tr><td><strong>Why?</strong></td><td>Reason → Evidence</td><td>Concentration → quiet library.</td></tr>
+                <tr><td><strong>Past / Now?</strong></td><td>Past → Change → Present</td><td>Memorisation → self-testing → better recall.</td></tr>
+                <tr><td><strong>Choice / Comparison?</strong></td><td>Preference → Contrast → Benefit</td><td>Pair work → interaction → confidence.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="figure-card" style="margin-bottom:var(--space-lg);">
+          <h2 style="font-family:var(--font-headline);margin:0 0 var(--space-sm);font-size:1.25rem;">III. Bốn tiêu chí chấm IELTS (mỗi tiêu chí 25%)</h2>
+          <div class="dossier-table-wrap">
+            <table class="dossier-table">
+              <thead>
+                <tr><th>Tiêu chí</th><th>Cách vận dụng khi nói về Study</th><th>Câu hỏi tự kiểm tra</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Fluency &amp; Coherence</strong></td>
+                  <td>Trả lời đúng trọng tâm; sắp xếp ý rõ ràng; ngắt nghỉ tự nhiên; không lặp từ nối máy móc.</td>
+                  <td>Câu trả lời có dễ theo dõi không?</td>
+                </tr>
+                <tr>
+                  <td><strong>Lexical Resource</strong></td>
+                  <td>Chọn collocation chính xác; thay cách diễn đạt khi quên từ; không cố nhồi idiom.</td>
+                  <td>Từ mình dùng có đúng nghĩa và ngữ cảnh không?</td>
+                </tr>
+                <tr>
+                  <td><strong>Grammatical Range &amp; Accuracy</strong></td>
+                  <td>Kết hợp câu đơn và phức phù hợp; dùng thì đúng khi kể quá khứ, thói quen hoặc dự định.</td>
+                  <td>Mình có dùng cấu trúc đúng và linh hoạt không?</td>
+                </tr>
+                <tr>
+                  <td><strong>Pronunciation</strong></td>
+                  <td>Nói đủ rõ; chú ý trọng âm từ, ngắt theo cụm nghĩa, nhấn thông tin quan trọng và ngữ điệu.</td>
+                  <td>Người nghe có hiểu mình dễ dàng không?</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="figure-card">
+          <h2 style="font-family:var(--font-headline);margin:0 0 var(--space-sm);font-size:1.25rem;">IV. Luyện triển khai ý theo 3 lượt nói &amp; ngắt cụm</h2>
+          <ol style="margin:0 0 var(--space-md);padding-left:1.25rem;display:flex;flex-direction:column;gap:0.4rem;">
+            <li><strong>Lượt 1 – Speak:</strong> Chọn một câu hỏi ở Phần III và trả lời tự nhiên, không nhìn mẫu. Ghi âm nếu có thể.</li>
+            <li><strong>Lượt 2 – Reflect:</strong> Nghe lại, ghi một điểm mạnh và một điểm cần cải thiện theo 4 tiêu chí.</li>
+            <li><strong>Lượt 3 – Upgrade:</strong> Thay một từ chung bằng cụm chính xác hơn, thêm một chi tiết thật, rồi nói lại nhịp nhàng.</li>
+          </ol>
+          <div style="background:var(--background);border:1px solid var(--outline-variant);border-left:3px solid var(--primary-container);padding:var(--space-md);border-radius:var(--rounded);">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-sm);margin-bottom:var(--space-xs);">
+              <span class="dossier-meta">VÍ DỤ LUYỆN NGẮT CỤM VÀ NHẤN Ý</span>
+              <button type="button" class="btn-audio" data-speak="` + escHtml(chunkExample) + `" onclick="speakFromData(this)">
+                <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                <span class="audio-btn-label">Nghe nhịp ngắt cụm</span>
+              </button>
+            </div>
+            <p style="font-family:var(--font-headline);font-size:1.1rem;margin:0 0 var(--space-xs);">
+              I prefer studying in the <strong>LIBRARY</strong> / because it’s usually <strong>QUIET</strong> / and I can concentrate on my <strong>WORK</strong>.
+            </p>
+            <p style="margin:0;font-size:0.85rem;color:var(--on-surface-variant);">
+              Dấu <strong>/</strong> gợi ý ngắt theo cụm ý; chữ in hoa thể hiện từ có thể nhấn mạnh. Điều chỉnh ngữ điệu tùy ý nghĩa muốn truyền đạt, không ngắt cứng.
+            </p>
+          </div>
+        </div>
+        ` + renderPager(`development`);
+    }
+
+    function renderAppliedPractice() {
+      let html = `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN II.E</span>
+          <span class="dossier-meta">APPLIED PRACTICE · NÂNG CẤP B1 → B2 → C1</span>
+        </div>
+        <h1 class="page-title">Thực hành Nâng cấp Câu trả lời qua 3 cấp độ</h1>
+        <p class="standfirst">Nghe sự khác biệt giữa B1, B2 và C1 trong cùng một câu hỏi, sau đó viết lại phiên bản của riêng em</p>
+
+        <div class="teacher-callout">
+          <span class="teacher-badge">Cách luyện</span>
+          <p class="teacher-text">
+            Hãy bấm nghe cả 3 phiên bản ở mỗi câu hỏi. Để ý rằng câu C1 không hề "làm màu" bằng từ quá hiếm, mà hay hơn nhờ <strong>ý sâu hơn, đối chiếu tự nhiên và nối câu mượt</strong>. Sau khi nghe, hãy gõ 2–3 từ khóa và câu trả lời của em vào ô bên dưới (tự động lưu).
+          </p>
+        </div>
+      `;
+
+      APPLIED_PRACTICE.forEach(function (ap) {
+        const draftVal = appState.appliedDrafts[String(ap.num)] || ``;
+        html += `
+          <article class="question-card">
+            <div class="q-header">
+              <div>
+                <span class="index-num">TÌNH HUỐNG 0` + ap.num + `</span>
+                <h2 class="q-en">` + escHtml(ap.question) + `</h2>
+                <div class="q-path">Development path: ` + escHtml(ap.path) + `</div>
+              </div>
+              <button type="button" class="btn-audio" data-speak="` + escHtml(ap.question) + `" onclick="speakFromData(this)">
+                <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+                <span class="audio-btn-label">Nghe câu hỏi</span>
+              </button>
+            </div>
+
+            <div class="vocab-tiers">
+              <div class="vocab-tier tier-common">
+                <div class="tier-badge-row">
+                  <span class="tier-tag tier-tag-common">B1 – Foundation</span>
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(ap.b1) + `" onclick="speakFromData(this)">
+                    <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                    <span class="audio-btn-label">Nghe B1</span>
+                  </button>
+                </div>
+                <p style="margin:0;font-size:0.9rem;">` + escHtml(ap.b1) + `</p>
+              </div>
+              <div class="vocab-tier tier-b2">
+                <div class="tier-badge-row">
+                  <span class="tier-tag tier-tag-b2">B2 – Development</span>
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(ap.b2) + `" onclick="speakFromData(this)">
+                    <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                    <span class="audio-btn-label">Nghe B2</span>
+                  </button>
+                </div>
+                <p style="margin:0;font-size:0.9rem;">` + escHtml(ap.b2) + `</p>
+              </div>
+              <div class="vocab-tier tier-c1">
+                <div class="tier-badge-row">
+                  <span class="tier-tag tier-tag-c1">C1 – Advanced</span>
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(ap.c1) + `" onclick="speakFromData(this)">
+                    <i data-lucide="play" aria-hidden="true" style="width:13px;height:13px;"></i>
+                    <span class="audio-btn-label">Nghe C1</span>
+                  </button>
+                </div>
+                <p style="margin:0;font-size:0.9rem;">` + escHtml(ap.c1) + `</p>
+              </div>
+            </div>
+
+            <div style="background:var(--surface-container);padding:var(--space-sm) var(--space-md);border-radius:var(--rounded);font-size:0.875rem;">
+              <strong>Phân tích nâng cấp:</strong> ` + escHtml(ap.upgrade) + `
+            </div>
+
+            <div class="practice-write-box">
+              <label for="applied-draft-` + ap.num + `" class="field-label">Your turn — Ghi 2–3 từ khóa trải nghiệm thật của em &amp; viết lại câu trả lời:</label>
+              <textarea id="applied-draft-` + ap.num + `" class="textarea-control" placeholder="Ví dụ: Keywords + câu trả lời bằng trải nghiệm của riêng bạn…" oninput="saveAppliedDraft(` + ap.num + `, this.value)">` + escHtml(draftVal) + `</textarea>
+            </div>
+          </article>
+        `;
+      });
+
+      // Self evaluation table
+      const se = appState.selfEval || {};
+      html += `
+        <div class="figure-card">
+          <h2 style="font-family:var(--font-headline);margin:0 0 var(--space-xs);font-size:1.25rem;">Nhiệm vụ tự luyện &amp; Bảng tự đánh giá sau khi ghi âm</h2>
+          <p style="margin:0 0 var(--space-md);font-size:0.9rem;color:var(--on-surface-variant);">Thay ít nhất 2 chi tiết trong mỗi mẫu bằng trải nghiệm thật của bản thân, sau đó ghi lại điểm mạnh và điểm cần cải thiện:</p>
+          <div class="dossier-table-wrap">
+            <table class="dossier-table">
+              <thead>
+                <tr><th>Tiêu chí</th><th>Điểm mạnh</th><th>Cần cải thiện</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Fluency &amp; Coherence</strong></td>
+                  <td><div class="field-group"><label for="se-fc-s" class="field-label">Điểm mạnh</label><input id="se-fc-s" type="text" class="input-control" value="` + escHtml(se.fcStrong || ``) + `" placeholder="Ví dụ: trả lời trực tiếp…" oninput="saveSelfEval('fcStrong', this.value)"></div></td>
+                  <td><div class="field-group"><label for="se-fc-i" class="field-label">Cần cải thiện</label><input id="se-fc-i" type="text" class="input-control" value="` + escHtml(se.fcImprove || ``) + `" placeholder="Ví dụ: giảm ậm ừ…" oninput="saveSelfEval('fcImprove', this.value)"></div></td>
+                </tr>
+                <tr>
+                  <td><strong>Lexical Resource</strong></td>
+                  <td><div class="field-group"><label for="se-lr-s" class="field-label">Điểm mạnh</label><input id="se-lr-s" type="text" class="input-control" value="` + escHtml(se.lrStrong || ``) + `" placeholder="Ví dụ: dùng collocation…" oninput="saveSelfEval('lrStrong', this.value)"></div></td>
+                  <td><div class="field-group"><label for="se-lr-i" class="field-label">Cần cải thiện</label><input id="se-lr-i" type="text" class="input-control" value="` + escHtml(se.lrImprove || ``) + `" placeholder="Ví dụ: tránh lặp từ…" oninput="saveSelfEval('lrImprove', this.value)"></div></td>
+                </tr>
+                <tr>
+                  <td><strong>Grammatical Range &amp; Accuracy</strong></td>
+                  <td><div class="field-group"><label for="se-gr-s" class="field-label">Điểm mạnh</label><input id="se-gr-s" type="text" class="input-control" value="` + escHtml(se.grStrong || ``) + `" placeholder="Ví dụ: chia thì đúng…" oninput="saveSelfEval('grStrong', this.value)"></div></td>
+                  <td><div class="field-group"><label for="se-gr-i" class="field-label">Cần cải thiện</label><input id="se-gr-i" type="text" class="input-control" value="` + escHtml(se.grImprove || ``) + `" placeholder="Ví dụ: thêm câu phức…" oninput="saveSelfEval('grImprove', this.value)"></div></td>
+                </tr>
+                <tr>
+                  <td><strong>Pronunciation</strong></td>
+                  <td><div class="field-group"><label for="se-pr-s" class="field-label">Điểm mạnh</label><input id="se-pr-s" type="text" class="input-control" value="` + escHtml(se.prStrong || ``) + `" placeholder="Ví dụ: ngắt cụm rõ…" oninput="saveSelfEval('prStrong', this.value)"></div></td>
+                  <td><div class="field-group"><label for="se-pr-i" class="field-label">Cần cải thiện</label><input id="se-pr-i" type="text" class="input-control" value="` + escHtml(se.prImprove || ``) + `" placeholder="Ví dụ: nhấn trọng âm…" oninput="saveSelfEval('prImprove', this.value)"></div></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      ` + renderPager(`applied`);
+
+      return html;
+    }
+
+    function countWords(str) {
+      const cleaned = (str || ``).trim();
+      if (!cleaned) return 0;
+      return cleaned.split(/\s+/).length;
+    }
+
+    function countUsedCues(text, cues) {
+      const lower = (text || ``).toLowerCase();
+      if (!lower) return [];
+      return cues.filter(function (cue) {
+        // Match full phrase or core stem word (first 2 significant words)
+        const cueLower = cue.toLowerCase().replace(`one's`, ``).trim();
+        if (lower.includes(cueLower)) return true;
+        const words = cueLower.split(/\s+/).filter(function (w) { return w.length >= 4; });
+        return words.length > 0 && words.every(function (w) { return lower.includes(w.slice(0, Math.max(4, w.length - 1))); });
+      });
+    }
+
+    function renderTopicQuestions(topicId) {
+      const topic = QUESTION_TOPICS.find(function (t) { return t.id === topicId; });
+      if (!topic) return ``;
+
+      let html = `
+        <div class="dossier-bar">
+          <span class="dossier-pill">PHẦN III · TOPIC ` + escHtml(topic.num) + `</span>
+          <span class="dossier-meta">QUESTION BANK · ` + escHtml(topic.titleEn.toUpperCase()) + `</span>
+        </div>
+        <h1 class="page-title">` + escHtml(topic.num + `. ` + topic.titleVi) + ` (` + escHtml(topic.titleEn) + `)</h1>
+        <p class="standfirst">Từ gợi ý → Nghe câu trả lời C1 &amp; soi Transcript → Viết lại câu trả lời của riêng bạn</p>
+
+        <div class="topic-vocab-strip">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--space-xs);">
+            <strong style="font-size:0.9rem;">Từ vựng trọng tâm của Topic (bấm để nghe phát âm):</strong>
+          </div>
+          <div class="cue-list">
+      `;
+      topic.usefulVocab.forEach(function (v) {
+        html += `<button type="button" class="cue-chip" data-speak="` + escHtml(v) + `" onclick="speakFromData(this)"><i data-lucide="volume-2" aria-hidden="true" style="width:12px;height:12px;"></i><span>` + escHtml(v) + `</span></button>`;
+      });
+      html += `</div></div>`;
+
+      topic.questions.forEach(function (q) {
+        const userAns = appState.questionAnswers[q.num] || ``;
+        const isDone = !!appState.questionDone[q.num];
+        const showTranscript = appState.transcriptVisible[q.num] !== false; // default true
+        const usedCues = countUsedCues(userAns, q.cues);
+        const wc = countWords(userAns);
+
+        html += `
+          <article id="q-card-` + q.num + `" class="question-card` + (isDone ? ` completed` : ``) + `">
+            <div class="q-header">
+              <div>
+                <span class="index-num">CÂU HỎI ` + escHtml(q.num) + `</span>
+                <h2 class="q-en">` + escHtml(q.qEn) + `</h2>
+                <p class="q-vi">` + escHtml(q.qVi) + `</p>
+                <div class="q-path">Hướng phát triển gợi ý: ` + escHtml(q.path) + `</div>
+              </div>
+              <div style="display:flex;gap:var(--space-xs);flex-wrap:wrap;">
+                <button type="button" class="btn-audio" data-speak="` + escHtml(q.qEn) + `" onclick="speakFromData(this)">
+                  <i data-lucide="volume-2" aria-hidden="true" style="width:14px;height:14px;"></i>
+                  <span class="audio-btn-label">Nghe câu hỏi</span>
+                </button>
+                <button type="button" class="btn-check` + (isDone ? ` done` : ``) + `" onclick="toggleQuestionDone('` + q.num + `')">
+                  <i data-lucide="check" aria-hidden="true" style="width:14px;height:14px;"></i>
+                  <span>` + (isDone ? `Đã luyện xong` : `Đánh dấu xong`) + `</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- 1. Từ gợi ý để trả lời -->
+            <div>
+              <div style="font-size:0.85rem;font-weight:700;color:var(--on-surface);">1. Từ &amp; cụm từ gợi ý để trả lời (bấm để nghe):</div>
+              <div id="cues-` + q.num + `" class="cue-list">
+                ` + q.cues.map(function (c) {
+                  const isUsed = usedCues.indexOf(c) !== -1;
+                  return `<button type="button" class="cue-chip` + (isUsed ? ` used` : ``) + `" data-speak="` + escHtml(c) + `" onclick="speakFromData(this)">`
+                    + `<i data-lucide="volume-2" aria-hidden="true" style="width:12px;height:12px;"></i>`
+                    + `<span>` + escHtml(c) + `</span>`
+                    + `</button>`;
+                }).join(``) + `
+              </div>
+            </div>
+
+            <!-- 2. Nghe câu trả lời C1 + Transcript -->
+            <div class="c1-transcript-box">
+              <div class="c1-controls">
+                <div style="display:flex;align-items:center;gap:var(--space-sm);flex-wrap:wrap;">
+                  <span class="tier-tag tier-tag-c1">C1 Sample Answer</span>
+                  <button type="button" class="btn-audio" data-speak="` + escHtml(q.c1Answer) + `" onclick="speakFromData(this)">
+                    <i data-lucide="play" aria-hidden="true" style="width:14px;height:14px;"></i>
+                    <span class="audio-btn-label">Nghe câu trả lời C1</span>
+                  </button>
+                </div>
+                <button type="button" class="btn btn-secondary btn-sm" onclick="toggleTranscript('` + q.num + `')">
+                  ` + (showTranscript ? `Ẩn Transcript (Luyện nghe chép)` : `Hiện Transcript C1`) + `
+                </button>
+              </div>
+              ` + (showTranscript ? `
+                <p class="transcript-text"><strong>Transcript:</strong> “ ` + escHtml(q.c1Answer) + ` ”</p>
+                <p class="transcript-note"><strong>Nhận xét của thầy:</strong> ` + escHtml(q.c1NoteVi) + `</p>
+              ` : `
+                <p class="transcript-hidden-note">Transcript đang tạm ẩn để bạn tập trung nghe hiểu trước. Bấm “Hiện Transcript C1” khi muốn đối chiếu lại.</p>
+              `) + `
+            </div>
+
+            <!-- 3. Chỗ viết lại câu trả lời sau khi nghe -->
+            <div class="practice-write-box">
+              <label for="q-ans-` + q.num + `" class="field-label">3. Viết lại câu trả lời của bạn sau khi nghe mẫu C1:</label>
+              <textarea id="q-ans-` + q.num + `" class="textarea-control" placeholder="Hãy trả lời theo ý thật của bạn, thử áp dụng ít nhất 1–2 từ gợi ý ở trên…" oninput="saveQuestionAnswer('` + q.num + `', this.value)">` + escHtml(userAns) + `</textarea>
+              <div id="q-fb-` + q.num + `" class="write-feedback">
+                <span>Số từ: <strong>` + wc + `</strong> từ ` + (wc > 0 ? `(khoảng ` + Math.max(5, Math.round((wc / 130) * 60)) + ` giây khi nói)` : ``) + `</span>
+                <span>Từ gợi ý đã áp dụng: <strong style="color:` + (usedCues.length > 0 ? `var(--positive)` : `var(--on-surface-variant)`) + `;">` + usedCues.length + `/` + q.cues.length + `</strong></span>
+              </div>
+            </div>
+          </article>
+        `;
+      });
+
+      html += renderPager(topicId);
+      return html;
+    }
+
+    function renderContent() {
+      const pane = document.getElementById(`content-pane`);
+      if (!pane) return;
+
+      const v = appState.activeView || `overview`;
+      let html = ``;
+      if (v === `overview`) {
+        html = renderOverview();
+      } else if (v.startsWith(`vocab-`)) {
+        html = renderVocabGroup(v);
+      } else if (v === `collocations`) {
+        html = renderCollocations();
+      } else if (v === `idioms`) {
+        html = renderIdioms();
+      } else if (v === `patterns`) {
+        html = renderPatterns();
+      } else if (v === `development`) {
+        html = renderDevelopment();
+      } else if (v === `applied`) {
+        html = renderAppliedPractice();
+      } else if (v.startsWith(`topic-`)) {
+        html = renderTopicQuestions(v);
+      } else {
+        html = renderOverview();
+      }
+
+      pane.innerHTML = html;
+      if (window.lucide && typeof window.lucide.createIcons === `function`) {
+        window.lucide.createIcons();
+      }
+    }
+
+    // =========================================================================
+    // 11. INTERACTION HANDLERS (HOISTED FUNCTIONS)
+    // =========================================================================
+    function handleVocabSearch(val) {
+      appState.vocabSearch = val;
+      renderContent();
+      const inp = document.getElementById(`vocab-search-input`);
+      if (inp) {
+        inp.focus();
+        const len = inp.value.length;
+        inp.setSelectionRange(len, len);
+      }
+      persistStateSoon();
+    }
+
+    function toggleVocabDone(num) {
+      const k = String(num);
+      appState.vocabLearned[k] = !appState.vocabLearned[k];
+      renderContent();
+      renderSidebarNav();
+      updateProgressUI();
+      persistStateSoon();
+    }
+
+    function togglePhraseDone(kind, id) {
+      const k = String(id);
+      if (kind === `colloc`) {
+        appState.collocLearned[k] = !appState.collocLearned[k];
+      } else {
+        appState.idiomLearned[k] = !appState.idiomLearned[k];
+      }
+      renderContent();
+      renderSidebarNav();
+      updateProgressUI();
+      persistStateSoon();
+    }
+
+    function saveAppliedDraft(num, val) {
+      appState.appliedDrafts[String(num)] = val;
+      persistStateSoon();
+    }
+
+    function saveSelfEval(field, val) {
+      if (!appState.selfEval) appState.selfEval = {};
+      appState.selfEval[field] = val;
+      persistStateSoon();
+    }
+
+    function toggleTranscript(qNum) {
+      const cur = appState.transcriptVisible[qNum] !== false;
+      appState.transcriptVisible[qNum] = !cur;
+      renderContent();
+      persistStateSoon();
+    }
+
+    function toggleQuestionDone(qNum) {
+      appState.questionDone[qNum] = !appState.questionDone[qNum];
+      renderContent();
+      renderSidebarNav();
+      updateProgressUI();
+      persistStateSoon();
+    }
+
+    function saveQuestionAnswer(qNum, val) {
+      appState.questionAnswers[qNum] = val;
+
+      // Update live word count & cue chips without re-rendering textarea (keeps cursor steady!)
+      let qObj = null;
+      QUESTION_TOPICS.forEach(function (t) {
+        t.questions.forEach(function (q) {
+          if (q.num === qNum) qObj = q;
+        });
+      });
+
+      if (qObj) {
+        const usedCues = countUsedCues(val, qObj.cues);
+        const wc = countWords(val);
+
+        const fb = document.getElementById(`q-fb-` + qNum);
+        if (fb) {
+          fb.innerHTML = `<span>Số từ: <strong>` + wc + `</strong> từ ` + (wc > 0 ? `(khoảng ` + Math.max(5, Math.round((wc / 130) * 60)) + ` giây khi nói)` : ``) + `</span>`
+            + `<span>Từ gợi ý đã áp dụng: <strong style="color:` + (usedCues.length > 0 ? `var(--positive)` : `var(--on-surface-variant)`) + `;">` + usedCues.length + `/` + qObj.cues.length + `</strong></span>`;
+        }
+
+        const cueWrap = document.getElementById(`cues-` + qNum);
+        if (cueWrap) {
+          const btns = cueWrap.querySelectorAll(`.cue-chip`);
+          btns.forEach(function (btn, idx) {
+            const cueText = qObj.cues[idx];
+            if (usedCues.indexOf(cueText) !== -1) {
+              btn.classList.add(`used`);
+            } else {
+              btn.classList.remove(`used`);
+            }
+          });
+        }
+      }
+
+      updateProgressUI();
+      renderSidebarNav();
+      persistStateSoon();
+    }
+
+    function exportStudentNotes() {
+      const lines = [];
+      lines.push(`BÀI TẬP LUYỆN NÓI IELTS PART 1 — TOPIC 03: STUDY`);
+      lines.push(`================================================`);
+      lines.push(``);
+
+      let hasAny = false;
+      lines.push(`PHẦN II.E — THỰC HÀNH NÂNG CẤP (YOUR TURN):`);
+      APPLIED_PRACTICE.forEach(function (ap) {
+        const draft = (appState.appliedDrafts[String(ap.num)] || ``).trim();
+        if (draft) {
+          hasAny = true;
+          lines.push(`[Câu ` + ap.num + `] ` + ap.question);
+          lines.push(`Bài viết của bạn: ` + draft);
+          lines.push(``);
+        }
+      });
+
+      lines.push(`PHẦN III — 60 CÂU HỎI THEO TOPIC:`);
+      QUESTION_TOPICS.forEach(function (t) {
+        t.questions.forEach(function (q) {
+          const ans = (appState.questionAnswers[q.num] || ``).trim();
+          if (ans) {
+            hasAny = true;
+            lines.push(`[Topic ` + t.num + ` - Q` + q.num + `] ` + q.qEn);
+            lines.push(`Bài viết của bạn: ` + ans);
+            lines.push(`Mẫu C1 tham khảo: ` + q.c1Answer);
+            lines.push(``);
+          }
+        });
+      });
+
+      if (!hasAny) {
+        showToast(`Bạn chưa viết câu trả lời nào để xuất. Hãy thử viết ít nhất 1 câu trước nhé!`);
+        return;
+      }
+
+      const content = lines.join(`\n`);
+      if (window.notebookAppApi && typeof window.notebookAppApi.triggerFileDownload === `function`) {
+        window.notebookAppApi.triggerFileDownload({
+          content: content,
+          contentType: `text/plain`,
+          encoding: `UTF-8`,
+          filename: `ielts-topic-03-study-notes.txt`
+        });
+      } else {
+        const blob = new Blob([content], { type: `text/plain;charset=utf-8` });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement(`a`);
+        a.href = url;
+        a.download = `ielts-topic-03-study-notes.txt`;
+        a.click();
+        URL.revokeObjectURL(url);
+      }
+      showToast(`Đã xuất file ghi chú bài làm của bạn!`);
+    }
+
+    function handleResetProgress(btn) {
+      if (!btn) return;
+      if (btn.dataset.armed !== `true`) {
+        btn.dataset.armed = `true`;
+        const span = btn.querySelector(`span`);
+        if (span) span.textContent = `Nhấn lần nữa để xóa hết`;
+        btn.style.borderColor = `var(--error)`;
+        btn.style.color = `var(--error)`;
+        setTimeout(function () {
+          if (btn.dataset.armed === `true`) {
+            btn.dataset.armed = `false`;
+            const s = btn.querySelector(`span`);
+            if (s) s.textContent = `Đặt lại tiến độ`;
+            btn.style.borderColor = ``;
+            btn.style.color = ``;
+          }
+        }, 4000);
+        return;
+      }
+
+      btn.dataset.armed = `false`;
+      const s = btn.querySelector(`span`);
+      if (s) s.textContent = `Đặt lại tiến độ`;
+      btn.style.borderColor = ``;
+      btn.style.color = ``;
+
+      appState = JSON.parse(JSON.stringify(DEFAULT_STATE));
+      persistStateNow();
+      syncSettingsUI();
+      renderSidebarNav();
+      updateProgressUI();
+      renderContent();
+      showToast(`Đã đặt lại toàn bộ tiến độ và bài viết!`);
+    }
+
+    function syncSettingsUI() {
+      const acc = document.getElementById(`voice-accent`);
+      const rate = document.getElementById(`speech-rate`);
+      if (acc) acc.value = appState.voiceAccent || `en-GB`;
+      if (rate) rate.value = appState.speechRate || `1.0`;
+    }
+
+    // =========================================================================
+    // 12. INITIALIZATION
+    // =========================================================================
+    async function initApp() {
+      if (`speechSynthesis` in window) {
+        loadVoices();
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+      }
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === `function`) {
+        try {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === `object`) {
+            appState = Object.assign(JSON.parse(JSON.stringify(DEFAULT_STATE)), saved);
+            if (!appState.vocabLearned) appState.vocabLearned = {};
+            if (!appState.collocLearned) appState.collocLearned = {};
+            if (!appState.idiomLearned) appState.idiomLearned = {};
+            if (!appState.appliedDrafts) appState.appliedDrafts = {};
+            if (!appState.selfEval) appState.selfEval = JSON.parse(JSON.stringify(DEFAULT_STATE.selfEval));
+            if (!appState.questionAnswers) appState.questionAnswers = {};
+            if (!appState.questionDone) appState.questionDone = {};
+            if (!appState.transcriptVisible) appState.transcriptVisible = {};
+          }
+        } catch (err) {
+          // Use defaults if state fetch fails
+        }
+      }
+
+      syncSettingsUI();
+      renderSidebarNav();
+      updateProgressUI();
+      renderContent();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === `function`) {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
